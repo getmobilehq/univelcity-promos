@@ -7,7 +7,6 @@ Site: [univelcity.netlify.app](https://univelcity.netlify.app)
 ## Quick start
 
 ```bash
-cd univelcity-promos
 npm install
 npm run dev          # Remotion Studio — preview & scrub
 ```
