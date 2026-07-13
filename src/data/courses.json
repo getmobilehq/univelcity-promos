@@ -1,0 +1,74 @@
+[
+  {
+    "id": "vibe-coding",
+    "title": "Vibe Coding",
+    "level": "Foundational",
+    "track": "Build",
+    "duration": "4 weeks",
+    "format": "Live · online",
+    "tagline": "Build and ship real apps with AI — no engineering background needed.",
+    "cta": "Apply for the next cohort",
+    "url": "univelcity.netlify.app/courses/vibe-coding",
+    "isNew": true
+  },
+  {
+    "id": "ai-product-management",
+    "title": "AI Product Management",
+    "level": "Intermediate",
+    "track": "Product",
+    "duration": "6 weeks",
+    "format": "Live · online",
+    "tagline": "Bridge product and AI to ship products that create real value.",
+    "cta": "Apply for the next cohort",
+    "url": "univelcity.netlify.app/courses/ai-product-management",
+    "isNew": false
+  },
+  {
+    "id": "ai-engineering",
+    "title": "AI Engineering",
+    "level": "Intermediate",
+    "track": "Engineering",
+    "duration": "8 weeks",
+    "format": "Live · online",
+    "tagline": "Build production applications powered by large language models.",
+    "cta": "Apply for the next cohort",
+    "url": "univelcity.netlify.app/courses/ai-engineering",
+    "isNew": false
+  },
+  {
+    "id": "advanced-ai-agents",
+    "title": "Advanced AI Agents",
+    "level": "Advanced",
+    "track": "Engineering",
+    "duration": "8 weeks",
+    "format": "Live · online",
+    "tagline": "Orchestrate multi-agent systems that reason, use tools, and automate real work.",
+    "cta": "Apply for the next cohort",
+    "url": "univelcity.netlify.app/courses/advanced-ai-agents",
+    "isNew": true
+  },
+  {
+    "id": "ai-evals",
+    "title": "AI Evals",
+    "level": "Int–Adv",
+    "track": "Quality",
+    "duration": "6 weeks",
+    "format": "Live · online",
+    "tagline": "Design the evaluation pipelines that make AI reliable enough to ship.",
+    "cta": "Apply for the next cohort",
+    "url": "univelcity.netlify.app/courses/ai-evals",
+    "isNew": false
+  },
+  {
+    "id": "ai-architect",
+    "title": "AI Architect",
+    "level": "Senior",
+    "track": "Engineering",
+    "duration": "6 weeks",
+    "format": "Live · online",
+    "tagline": "Design production-grade AI systems and make the calls that keep them reliable.",
+    "cta": "Apply for the next cohort",
+    "url": "univelcity.netlify.app/courses/ai-architect",
+    "isNew": false
+  }
+]
