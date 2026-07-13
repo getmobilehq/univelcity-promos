@@ -7,7 +7,7 @@
     "duration": "4 weeks",
     "format": "Live · online",
     "tagline": "Build and ship real apps with AI — no engineering background needed.",
-    "cta": "Apply for the next cohort",
+    "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/vibe-coding",
     "isNew": true
   },
@@ -19,7 +19,7 @@
     "duration": "6 weeks",
     "format": "Live · online",
     "tagline": "Bridge product and AI to ship products that create real value.",
-    "cta": "Apply for the next cohort",
+    "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/ai-product-management",
     "isNew": false
   },
@@ -31,7 +31,7 @@
     "duration": "8 weeks",
     "format": "Live · online",
     "tagline": "Build production applications powered by large language models.",
-    "cta": "Apply for the next cohort",
+    "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/ai-engineering",
     "isNew": false
   },
@@ -43,7 +43,7 @@
     "duration": "8 weeks",
     "format": "Live · online",
     "tagline": "Orchestrate multi-agent systems that reason, use tools, and automate real work.",
-    "cta": "Apply for the next cohort",
+    "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/advanced-ai-agents",
     "isNew": true
   },
@@ -55,7 +55,7 @@
     "duration": "6 weeks",
     "format": "Live · online",
     "tagline": "Design the evaluation pipelines that make AI reliable enough to ship.",
-    "cta": "Apply for the next cohort",
+    "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/ai-evals",
     "isNew": false
   },
@@ -67,7 +67,7 @@
     "duration": "6 weeks",
     "format": "Live · online",
     "tagline": "Design production-grade AI systems and make the calls that keep them reliable.",
-    "cta": "Apply for the next cohort",
+    "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/ai-architect",
     "isNew": false
   }

@@ -8,7 +8,9 @@ import {
 } from "remotion";
 import { Background } from "./components/Background";
 import { FadeIn } from "./components/FadeIn";
+import { Logo } from "./components/Logo";
 import { brand, type Course } from "./data/brand";
+import "./fonts";
 
 export type CoursePromoProps = {
   course: Course;
@@ -31,11 +33,13 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
       config: { damping: 14, stiffness: 120 },
     }),
     [0, 1],
-    [0.92, 1],
+    [0.94, 1],
   );
 
   return (
-    <AbsoluteFill style={{ fontFamily: brand.fonts.sans, color: brand.colors.text }}>
+    <AbsoluteFill
+      style={{ fontFamily: brand.fonts.sans, color: brand.colors.text }}
+    >
       <Background />
 
       <AbsoluteFill
@@ -55,22 +59,16 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
           }}
         >
           <FadeIn delay={0}>
-            <div style={{ display: "flex", alignItems: "baseline", gap: 16 }}>
-              <span
-                style={{
-                  fontSize: 36,
-                  fontWeight: 700,
-                  letterSpacing: "-0.03em",
-                }}
-              >
-                {brand.name}
-              </span>
+            <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+              <Logo height={44} />
               <span
                 style={{
                   fontFamily: brand.fonts.mono,
-                  fontSize: 22,
-                  color: brand.colors.accentHot,
-                  opacity: 0.9,
+                  fontSize: 18,
+                  fontWeight: 600,
+                  letterSpacing: "0.4em",
+                  textTransform: "uppercase",
+                  color: brand.colors.green,
                 }}
               >
                 {brand.formula}
@@ -81,9 +79,10 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
           <FadeIn delay={4}>
             <div
               style={{
-                fontSize: 22,
-                color: brand.colors.textMuted,
-                letterSpacing: "0.04em",
+                fontSize: 18,
+                fontWeight: 600,
+                color: brand.colors.textSoft,
+                letterSpacing: "0.12em",
                 textTransform: "uppercase",
               }}
             >
@@ -93,7 +92,7 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
         </div>
 
         {/* Main copy */}
-        <div style={{ maxWidth: 920 }}>
+        <div style={{ maxWidth: 960 }}>
           <FadeIn delay={12}>
             <div
               style={{
@@ -107,7 +106,7 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
               <Pill label={course.track} />
               <Pill label={course.level} muted />
               <Pill label={course.duration} muted />
-              {course.isNew ? <Pill label="New" accent="green" /> : null}
+              {course.isNew ? <Pill label="New" accent /> : null}
             </div>
           </FadeIn>
 
@@ -115,11 +114,13 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
             <h1
               style={{
                 margin: 0,
+                fontFamily: brand.fonts.display,
                 fontSize: 96,
                 lineHeight: 1.02,
                 fontWeight: 700,
-                letterSpacing: "-0.04em",
-                maxWidth: 900,
+                letterSpacing: "-0.035em",
+                maxWidth: 920,
+                fontVariationSettings: '"opsz" 72',
               }}
             >
               {course.title}
@@ -130,11 +131,11 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
             <p
               style={{
                 margin: "28px 0 0",
-                fontSize: 34,
-                lineHeight: 1.35,
+                fontSize: 32,
+                lineHeight: 1.4,
                 color: brand.colors.textMuted,
                 maxWidth: 820,
-                fontWeight: 450,
+                fontWeight: 400,
               }}
             >
               {course.tagline}
@@ -156,13 +157,14 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
               style={{
                 transform: `scale(${ctaScale})`,
                 transformOrigin: "left bottom",
-                background: brand.colors.text,
-                color: brand.colors.bg,
-                padding: "22px 36px",
-                borderRadius: 999,
-                fontSize: 28,
-                fontWeight: 650,
-                letterSpacing: "-0.02em",
+                background: brand.colors.ctaBg,
+                color: brand.colors.ctaText,
+                padding: "20px 34px",
+                borderRadius: brand.radii.md,
+                fontSize: 26,
+                fontWeight: 600,
+                letterSpacing: "-0.01em",
+                boxShadow: "0 12px 32px rgba(96, 194, 106, 0.28)",
               }}
             >
               {course.cta}
@@ -173,18 +175,21 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
             <div style={{ textAlign: "right" }}>
               <div
                 style={{
-                  fontSize: 22,
-                  color: brand.colors.textMuted,
-                  marginBottom: 8,
+                  fontSize: 18,
+                  fontWeight: 600,
+                  letterSpacing: "0.12em",
+                  textTransform: "uppercase",
+                  color: brand.colors.textSoft,
+                  marginBottom: 10,
                 }}
               >
                 Learn more
               </div>
               <div
                 style={{
-                  fontSize: 26,
+                  fontSize: 24,
                   fontWeight: 600,
-                  color: brand.colors.accentHot,
+                  color: brand.colors.green,
                   opacity: interpolate(endHold, [0, 1], [0.85, 1]),
                 }}
               >
@@ -201,32 +206,33 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
 const Pill: React.FC<{
   label: string;
   muted?: boolean;
-  accent?: "green" | "purple";
+  accent?: boolean;
 }> = ({ label, muted, accent }) => {
-  const background = accent === "green"
-    ? "rgba(34, 197, 94, 0.16)"
+  const background = accent
+    ? brand.colors.accentSoft
     : muted
-      ? brand.colors.surface
+      ? "rgba(255, 255, 255, 0.06)"
       : brand.colors.accentSoft;
 
-  const color = accent === "green"
-    ? brand.colors.newBadge
+  const color = accent
+    ? brand.colors.green
     : muted
       ? brand.colors.textMuted
-      : brand.colors.accentHot;
+      : brand.colors.green;
 
   return (
     <span
       style={{
         display: "inline-flex",
         alignItems: "center",
-        padding: "10px 18px",
-        borderRadius: 999,
+        padding: "10px 16px",
+        borderRadius: brand.radii.pill,
         background,
         color,
-        fontSize: 22,
+        fontSize: 18,
         fontWeight: 600,
-        letterSpacing: "0.01em",
+        letterSpacing: "0.04em",
+        textTransform: "uppercase",
         border: `1px solid ${brand.colors.line}`,
       }}
     >

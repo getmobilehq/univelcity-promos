@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  .card { padding: 20px 24px; }
+  .scale { display: grid; grid-template-columns: repeat(11, 1fr); gap: 6px; }
+  .step { aspect-ratio: 1 / 1.1; border-radius: 8px; display: flex; flex-direction: column; justify-content: flex-end; padding: 6px 7px;
+          font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.02em; }
+  .step b { font-size: 10px; display: block; }
+  .label { font-family: var(--font-sans); font-weight: 600; font-size: 12px; color: var(--fg-2); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="label">Navy scale</div>
+  <div class="scale">
+    <div class="step" style="background: var(--uv-navy-50);  color: var(--uv-navy);"><b>50</b>EBF0F7</div>
+    <div class="step" style="background: var(--uv-navy-100); color: var(--uv-navy);"><b>100</b>C8D4E5</div>
+    <div class="step" style="background: var(--uv-navy-200); color: var(--uv-navy);"><b>200</b>94A8C5</div>
+    <div class="step" style="background: var(--uv-navy-300); color: var(--uv-white);"><b>300</b>5F7BA4</div>
+    <div class="step" style="background: var(--uv-navy-400); color: var(--uv-white);"><b>400</b>2E5083</div>
+    <div class="step" style="background: var(--uv-navy-500); color: var(--uv-white); outline: 2px solid var(--uv-green-400); outline-offset: -2px;"><b>500</b>002859</div>
+    <div class="step" style="background: var(--uv-navy-600); color: var(--uv-white);"><b>600</b>00214A</div>
+    <div class="step" style="background: var(--uv-navy-700); color: var(--uv-white);"><b>700</b>001A3B</div>
+    <div class="step" style="background: var(--uv-navy-800); color: var(--uv-white);"><b>800</b>00132C</div>
+    <div class="step" style="background: var(--uv-navy-900); color: var(--uv-white);"><b>900</b>000C1D</div>
+    <div class="step" style="background: var(--uv-navy-950); color: var(--uv-white);"><b>950</b>00060F</div>
+  </div>
+</div>
+</body></html>

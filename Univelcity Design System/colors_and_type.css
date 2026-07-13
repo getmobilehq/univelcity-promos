@@ -1,0 +1,338 @@
+/* =========================================================================
+   Univelcity Design System — Colors & Type
+   v2026.1 — Fresh minimalist tokens for a young, vibrant, professional
+   technology workforce brand.
+   ========================================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* ----- BRAND CORE ------------------------------------------------------ */
+  --uv-navy:           #002859;   /* Primary brand */
+  --uv-green:          #60C26A;   /* Accent / accelerator */
+
+  /* ----- NAVY SCALE (cool, deep, professional) -------------------------- */
+  --uv-navy-50:        #EBF0F7;
+  --uv-navy-100:       #C8D4E5;
+  --uv-navy-200:       #94A8C5;
+  --uv-navy-300:       #5F7BA4;
+  --uv-navy-400:       #2E5083;
+  --uv-navy-500:       #002859;   /* = brand navy */
+  --uv-navy-600:       #00214A;
+  --uv-navy-700:       #001A3B;
+  --uv-navy-800:       #00132C;
+  --uv-navy-900:       #000C1D;
+  --uv-navy-950:       #00060F;
+
+  /* ----- GREEN SCALE (fresh, energetic, growth) ------------------------- */
+  --uv-green-50:       #ECF9EE;
+  --uv-green-100:      #CFEFD4;
+  --uv-green-200:      #A4E1AC;
+  --uv-green-300:      #7AD285;
+  --uv-green-400:      #60C26A;   /* = brand green */
+  --uv-green-500:      #44A94F;
+  --uv-green-600:      #348B3D;
+  --uv-green-700:      #266C2D;
+  --uv-green-800:      #194D1F;
+  --uv-green-900:      #0E2F12;
+
+  /* ----- NEUTRALS (warm-cool, slightly desaturated for 2026 minimal) --- */
+  --uv-ink:            #0B0F19;
+  --uv-graphite:       #1F2937;
+  --uv-slate-700:      #334155;
+  --uv-slate-600:      #475569;
+  --uv-slate-500:      #64748B;
+  --uv-slate-400:      #94A3B8;
+  --uv-slate-300:      #CBD5E1;
+  --uv-slate-200:      #E2E8F0;
+  --uv-slate-100:      #F1F5F9;
+  --uv-slate-50:       #F8FAFC;
+  --uv-paper:          #FBFBF8;   /* warm off-white — softens navy/green */
+  --uv-white:          #FFFFFF;
+
+  /* ----- SEMANTIC -------------------------------------------------------- */
+  --uv-success:        var(--uv-green-500);
+  --uv-success-soft:   var(--uv-green-50);
+  --uv-warning:        #F4A93A;
+  --uv-warning-soft:   #FFF4E0;
+  --uv-danger:         #E5484D;
+  --uv-danger-soft:    #FFE9EA;
+  --uv-info:           var(--uv-navy-400);
+  --uv-info-soft:      var(--uv-navy-50);
+
+  /* ----- SURFACES (light) ----------------------------------------------- */
+  --bg:                var(--uv-paper);
+  --bg-subtle:         var(--uv-slate-50);
+  --bg-muted:          var(--uv-slate-100);
+  --surface:           var(--uv-white);
+  --surface-raised:    var(--uv-white);
+  --surface-inverse:   var(--uv-navy);
+
+  /* ----- FOREGROUND ----------------------------------------------------- */
+  --fg-1:              var(--uv-ink);          /* primary text */
+  --fg-2:              var(--uv-slate-700);    /* secondary text */
+  --fg-3:              var(--uv-slate-500);    /* tertiary / captions */
+  --fg-4:              var(--uv-slate-400);    /* disabled / hints */
+  --fg-on-navy:        var(--uv-white);
+  --fg-on-green:       var(--uv-navy);
+  --fg-brand:          var(--uv-navy);
+  --fg-accent:         var(--uv-green-500);
+
+  /* ----- BORDERS -------------------------------------------------------- */
+  --border-subtle:     rgba(11, 15, 25, 0.06);
+  --border-default:    rgba(11, 15, 25, 0.10);
+  --border-strong:     rgba(11, 15, 25, 0.16);
+  --border-brand:      var(--uv-navy);
+  --border-accent:     var(--uv-green-400);
+
+  /* ----- FOCUS RING ----------------------------------------------------- */
+  --focus-ring:        0 0 0 3px rgba(96, 194, 106, 0.35);
+  --focus-ring-navy:   0 0 0 3px rgba(0, 40, 89, 0.25);
+
+  /* ----- RADII ---------------------------------------------------------- */
+  --r-xs:              4px;
+  --r-sm:              6px;
+  --r-md:              10px;
+  --r-lg:              14px;
+  --r-xl:              20px;
+  --r-2xl:             28px;
+  --r-pill:            999px;
+
+  /* ----- ELEVATION (soft, cool-cast — never cartoonish) ----------------- */
+  --shadow-xs:         0 1px 2px rgba(0, 19, 44, 0.04);
+  --shadow-sm:         0 1px 2px rgba(0, 19, 44, 0.06), 0 2px 4px rgba(0, 19, 44, 0.04);
+  --shadow-md:         0 4px 8px rgba(0, 19, 44, 0.06), 0 2px 4px rgba(0, 19, 44, 0.04);
+  --shadow-lg:         0 12px 24px rgba(0, 19, 44, 0.08), 0 4px 8px rgba(0, 19, 44, 0.04);
+  --shadow-xl:         0 24px 48px rgba(0, 19, 44, 0.10), 0 8px 16px rgba(0, 19, 44, 0.06);
+  --shadow-brand:      0 12px 32px rgba(0, 40, 89, 0.18);
+  --shadow-accent:     0 12px 32px rgba(96, 194, 106, 0.28);
+
+  /* ----- SPACING (8pt-ish with 4 baseline) ------------------------------ */
+  --s-0:               0;
+  --s-1:               4px;
+  --s-2:               8px;
+  --s-3:               12px;
+  --s-4:               16px;
+  --s-5:               20px;
+  --s-6:               24px;
+  --s-8:               32px;
+  --s-10:              40px;
+  --s-12:              48px;
+  --s-16:              64px;
+  --s-20:              80px;
+  --s-24:              96px;
+  --s-32:              128px;
+
+  /* ----- MOTION --------------------------------------------------------- */
+  --ease-out:          cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out:       cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring:       cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast:          120ms;
+  --dur-base:          200ms;
+  --dur-slow:          360ms;
+
+  /* ----- TYPOGRAPHY ----------------------------------------------------- */
+  --font-display:      'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
+  --font-sans:         'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:         'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* fluid type — cap min/max for predictability */
+  --fs-xs:             12px;
+  --fs-sm:             13px;
+  --fs-base:           15px;
+  --fs-md:             17px;
+  --fs-lg:             20px;
+  --fs-xl:             24px;
+  --fs-2xl:            32px;
+  --fs-3xl:            44px;
+  --fs-4xl:            60px;
+  --fs-5xl:            84px;
+  --fs-6xl:            116px;
+
+  --lh-tight:          1.05;
+  --lh-snug:           1.2;
+  --lh-normal:         1.45;
+  --lh-relaxed:        1.6;
+
+  --tracking-tight:    -0.02em;
+  --tracking-snug:     -0.01em;
+  --tracking-normal:   0;
+  --tracking-wide:     0.04em;
+  --tracking-wider:    0.12em;
+}
+
+/* ===========================================================================
+   Semantic type recipes — apply with class or @extend.
+   ========================================================================= */
+
+.uv-display-1, .uv-h0 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-6xl);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  color: var(--fg-1);
+  font-variation-settings: "opsz" 96;
+}
+
+.uv-display-2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-5xl);
+  line-height: var(--lh-tight);
+  letter-spacing: -0.03em;
+  color: var(--fg-1);
+  font-variation-settings: "opsz" 72;
+}
+
+.uv-h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-4xl);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-1);
+  font-variation-settings: "opsz" 48;
+}
+
+.uv-h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--fs-3xl);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-1);
+  font-variation-settings: "opsz" 36;
+}
+
+.uv-h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--fs-2xl);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-snug);
+  color: var(--fg-1);
+}
+
+.uv-h4 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--fs-xl);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-snug);
+  color: var(--fg-1);
+}
+
+.uv-h5 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--fs-lg);
+  line-height: var(--lh-snug);
+  color: var(--fg-1);
+}
+
+.uv-lead {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: var(--fs-md);
+  line-height: var(--lh-relaxed);
+  color: var(--fg-2);
+  text-wrap: pretty;
+}
+
+.uv-body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: var(--fs-base);
+  line-height: var(--lh-normal);
+  color: var(--fg-1);
+  text-wrap: pretty;
+}
+
+.uv-body-sm {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: var(--fs-sm);
+  line-height: var(--lh-normal);
+  color: var(--fg-2);
+}
+
+.uv-caption {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: var(--fs-xs);
+  line-height: var(--lh-normal);
+  color: var(--fg-3);
+  letter-spacing: 0.01em;
+}
+
+.uv-eyebrow {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--fs-xs);
+  line-height: 1;
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--fg-accent);
+}
+
+.uv-label {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: var(--fs-sm);
+  letter-spacing: 0.005em;
+  color: var(--fg-2);
+}
+
+.uv-mono {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: var(--fs-sm);
+  letter-spacing: 0;
+  color: var(--fg-2);
+}
+
+.uv-code {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 0.92em;
+  background: var(--uv-slate-100);
+  color: var(--uv-navy);
+  padding: 2px 6px;
+  border-radius: var(--r-xs);
+}
+
+/* The brand "formula" set — mono, wide-tracked, accent green.
+   Reference to the Univelcity tagline glyph: A = V / T */
+.uv-formula {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--fg-accent);
+}
+
+/* ===========================================================================
+   Base reset + page defaults.
+   ========================================================================= */
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+  line-height: var(--lh-normal);
+  color: var(--fg-1);
+  background: var(--bg);
+}
+
+/* Selection uses brand green */
+::selection {
+  background: var(--uv-green-200);
+  color: var(--uv-navy);
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  .card { padding: 22px 28px; display: flex; flex-direction: column; gap: 16px; }
+  .ann { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: var(--r-md);
+         border: 1px solid var(--border-subtle); }
+  .ann .ico { width: 18px; height: 18px; flex-shrink: 0; margin-top: 1px; }
+  .ann h4 { margin: 0; font-family: var(--font-sans); font-weight: 600; font-size: 14px; color: var(--fg-1); }
+  .ann p { margin: 2px 0 0; font-family: var(--font-sans); font-size: 13px; color: var(--fg-2); line-height: 1.5; }
+  .a-success { background: var(--uv-green-50); border-color: rgba(96,194,106,0.3); }
+  .a-success .ico { color: var(--uv-green-600); }
+  .a-info { background: var(--uv-navy-50); border-color: rgba(0,40,89,0.15); }
+  .a-info .ico { color: var(--uv-navy); }
+  .a-warn { background: var(--uv-warning-soft); border-color: rgba(244,169,58,0.35); }
+  .a-warn .ico { color: #B0760E; }
+  .a-danger { background: var(--uv-danger-soft); border-color: rgba(229,72,77,0.25); }
+  .a-danger .ico { color: var(--uv-danger); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="ann a-success">
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+    <div><h4>Application accepted</h4><p>Welcome to Cohort 12. Orientation is Monday at 09:00 WAT.</p></div>
+  </div>
+  <div class="ann a-info">
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+    <div><h4>New scholarship available</h4><p>Up to 50% off for shortlisted applicants. Apply by 14 Jun.</p></div>
+  </div>
+  <div class="ann a-warn">
+    <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+    <div><h4>Profile is 60% complete</h4><p>Add a portfolio link to be visible to hiring partners.</p></div>
+  </div>
+</div>
+</body></html>

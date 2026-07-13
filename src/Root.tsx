@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition } from "remotion";
 import "./index.css";
+import "./fonts";
 import { BrandPromo } from "./BrandPromo";
 import { CoursePromo, type CoursePromoProps } from "./CoursePromo";
 import courses from "./data/courses.json";

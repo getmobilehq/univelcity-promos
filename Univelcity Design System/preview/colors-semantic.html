@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  .card { padding: 24px 28px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .sem { border-radius: var(--r-md); padding: 16px; display: flex; flex-direction: column; gap: 8px;
+         border: 1px solid var(--border-subtle); }
+  .pip { width: 32px; height: 32px; border-radius: var(--r-sm); }
+  .h { font-family: var(--font-sans); font-weight: 600; font-size: 14px; color: var(--fg-1); }
+  .m { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="sem" style="background: var(--uv-success-soft);">
+    <div class="pip" style="background: var(--uv-success);"></div>
+    <div class="h">Success</div>
+    <div class="m">--uv-success · #44A94F</div>
+  </div>
+  <div class="sem" style="background: var(--uv-warning-soft);">
+    <div class="pip" style="background: var(--uv-warning);"></div>
+    <div class="h">Warning</div>
+    <div class="m">--uv-warning · #F4A93A</div>
+  </div>
+  <div class="sem" style="background: var(--uv-danger-soft);">
+    <div class="pip" style="background: var(--uv-danger);"></div>
+    <div class="h">Danger</div>
+    <div class="m">--uv-danger · #E5484D</div>
+  </div>
+  <div class="sem" style="background: var(--uv-info-soft);">
+    <div class="pip" style="background: var(--uv-info);"></div>
+    <div class="h">Info</div>
+    <div class="m">--uv-info · #2E5083</div>
+  </div>
+</div>
+</body></html>

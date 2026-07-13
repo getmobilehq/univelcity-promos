@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-subtle); }
+  .card { padding: 24px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .stat {
+    background: var(--surface); border-radius: var(--r-lg);
+    padding: 18px 18px; border: 1px solid var(--border-subtle);
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .eyebrow { font-family: var(--font-sans); font-weight: 600; font-size: 11px;
+             letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg-accent); }
+  .num { font-family: var(--font-display); font-weight: 700; font-size: 36px;
+         color: var(--fg-1); letter-spacing: -0.025em; line-height: 1; font-variation-settings: "opsz" 36; }
+  .num small { font-size: 18px; color: var(--fg-3); font-weight: 500; }
+  .delta { font-family: var(--font-mono); font-size: 11px; color: var(--uv-green-600); display: flex; align-items: center; gap: 4px; }
+  .stat.invert { background: var(--uv-navy); color: var(--uv-white); border: none; }
+  .stat.invert .eyebrow { color: var(--uv-green-300); }
+  .stat.invert .num { color: var(--uv-white); }
+  .stat.invert .num small { color: var(--uv-navy-200); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="stat">
+    <div class="eyebrow">Placement rate</div>
+    <div class="num">92<small>%</small></div>
+    <div class="delta">▲ 4pp YoY</div>
+  </div>
+  <div class="stat invert">
+    <div class="eyebrow">Graduates · 2025</div>
+    <div class="num">1,840</div>
+    <div class="delta" style="color: var(--uv-green-300);">▲ 22% YoY</div>
+  </div>
+  <div class="stat">
+    <div class="eyebrow">Avg. time to hire</div>
+    <div class="num">11<small> wks</small></div>
+    <div class="delta" style="color: var(--uv-navy-400);">▼ 2 wks</div>
+  </div>
+</div>
+</body></html>

@@ -29,9 +29,12 @@ Outputs land in `out/`.
 | File | What to change |
 |------|----------------|
 | `src/data/courses.json` | Course title, tagline, duration, URL, badges |
-| `src/data/brand.ts` | Brand name, formula, site URL, colors |
+| `src/data/brand.ts` | Tokens mapped from the design system |
 | `src/CoursePromo.tsx` | Course ad layout / motion |
 | `src/BrandPromo.tsx` | Brand hero layout / motion |
+| `Univelcity Design System/` | Canonical brand kit (colors, type, logos) |
+
+Brand colors and type follow **Univelcity Design System v2026.1**: navy `#002859`, green `#60C26A`, Bricolage Grotesque + Inter + JetBrains Mono, formula `A = V / T`. Logos are copied into `public/` for rendering.
 
 When the custom domain goes live, update `siteUrl` / `siteLabel` in `brand.ts` and each course `url` in `courses.json`.
 

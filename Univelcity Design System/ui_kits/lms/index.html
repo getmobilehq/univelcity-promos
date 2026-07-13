@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Univelcity — Learner Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="../../colors_and_type.css" />
+<link rel="stylesheet" href="styles.css" />
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root" data-screen-label="LMS — Learner dashboard"></div>
+
+<script type="text/babel" src="Sidebar.jsx"></script>
+<script type="text/babel" src="Topbar.jsx"></script>
+<script type="text/babel" src="ProgressCard.jsx"></script>
+<script type="text/babel" src="TodayPanel.jsx"></script>
+<script type="text/babel" src="StatsAndMentor.jsx"></script>
+
+<script type="text/babel">
+const { useState } = React;
+function App() {
+  const [active, setActive] = useState('dashboard');
+  return (
+    <div className="lms-app">
+      <LmsSidebar active={active} onNav={setActive} />
+      <div>
+        <LmsTopbar />
+        <main className="lms-main">
+          <LmsProgressCard />
+          <LmsStatsRow />
+          <LmsTodayPanel />
+          <div className="lms-bottom">
+            <LmsMentorCard />
+            <div className="lms-card">
+              <div className="uv-eyebrow">Hiring partner activity</div>
+              <h3 className="uv-h5" style={{margin: '12px 0 14px'}}>2 partners viewed your profile</h3>
+              <div style={{display:'flex', flexDirection:'column', gap:10}}>
+                <div style={{display:'flex',alignItems:'center',gap:10,padding:'10px 0',borderTop:'1px solid var(--border-subtle)'}}>
+                  <div style={{width:32,height:32,borderRadius:6,background:'var(--uv-navy-50)',display:'flex',alignItems:'center',justifyContent:'center',fontFamily:'var(--font-display)',fontWeight:700,fontSize:12,color:'var(--uv-navy)'}}>K</div>
+                  <div style={{flex:1}}>
+                    <div style={{fontFamily:'var(--font-sans)',fontWeight:500,fontSize:14}}>Kuda</div>
+                    <div className="uv-caption">Frontend Engineer · 2 days ago</div>
+                  </div>
+                  <span className="uv-pill uv-pill--green">● Viewed</span>
+                </div>
+                <div style={{display:'flex',alignItems:'center',gap:10,padding:'10px 0',borderTop:'1px solid var(--border-subtle)'}}>
+                  <div style={{width:32,height:32,borderRadius:6,background:'var(--uv-navy-50)',display:'flex',alignItems:'center',justifyContent:'center',fontFamily:'var(--font-display)',fontWeight:700,fontSize:12,color:'var(--uv-navy)'}}>F</div>
+                  <div style={{flex:1}}>
+                    <div style={{fontFamily:'var(--font-sans)',fontWeight:500,fontSize:14}}>Flutterwave</div>
+                    <div className="uv-caption">UI Engineer · 4 days ago</div>
+                  </div>
+                  <span className="uv-pill">Saved</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+</body>
+</html>

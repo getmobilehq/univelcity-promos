@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-subtle); }
+  .card { padding: 28px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+  .tile { aspect-ratio: 1; background: var(--uv-white); border-radius: var(--r-md); display: flex; align-items: flex-end; padding: 10px;
+          font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="tile" style="box-shadow: var(--shadow-xs);">xs</div>
+  <div class="tile" style="box-shadow: var(--shadow-sm);">sm · default</div>
+  <div class="tile" style="box-shadow: var(--shadow-md);">md</div>
+  <div class="tile" style="box-shadow: var(--shadow-lg);">lg</div>
+  <div class="tile" style="box-shadow: var(--shadow-xl);">xl</div>
+</div>
+</body></html>

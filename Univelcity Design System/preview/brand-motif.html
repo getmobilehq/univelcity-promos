@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  .card { padding: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .panel {
+    border-radius: var(--r-lg); padding: 24px;
+    min-height: 200px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    overflow: hidden; position: relative;
+  }
+  .navy {
+    background: var(--uv-navy); color: var(--uv-white);
+    background-image: repeating-linear-gradient(135deg, rgba(255,255,255,0.05) 0 2px, transparent 2px 18px);
+  }
+  .paper {
+    background: var(--uv-paper); color: var(--uv-navy);
+    background-image: repeating-linear-gradient(135deg, rgba(0,40,89,0.04) 0 2px, transparent 2px 18px);
+    border: 1px solid var(--border-subtle);
+  }
+  .ticks { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.4em; opacity: 0.6; }
+  .h { font-family: var(--font-display); font-weight: 700; font-size: 26px; line-height: 1.05; letter-spacing: -0.025em; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="panel navy">
+    <div class="ticks">DIAGONAL · MOTIF</div>
+    <div class="h">Forward<br/>at speed.</div>
+  </div>
+  <div class="panel paper">
+    <div class="ticks" style="color: var(--uv-green-600);">A = V / T</div>
+    <div class="h">Built for<br/>the cohort.</div>
+  </div>
+</div>
+</body></html>

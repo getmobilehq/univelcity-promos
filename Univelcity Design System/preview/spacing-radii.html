@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  .card { padding: 24px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+  .swatch { aspect-ratio: 1; background: var(--uv-navy); border: 1px solid var(--border-default); display: flex; align-items: flex-end; padding: 8px;
+            font-family: var(--font-mono); font-size: 10px; color: var(--uv-white); letter-spacing: 0.04em; }
+  .swatch.alt { background: var(--surface); color: var(--fg-2); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="swatch alt" style="border-radius: var(--r-xs);">xs · 4</div>
+  <div class="swatch alt" style="border-radius: var(--r-sm);">sm · 6</div>
+  <div class="swatch alt" style="border-radius: var(--r-md);">md · 10</div>
+  <div class="swatch" style="border-radius: var(--r-lg);">lg · 14</div>
+  <div class="swatch" style="border-radius: var(--r-xl);">xl · 20</div>
+  <div class="swatch" style="border-radius: var(--r-2xl);">2xl · 28</div>
+</div>
+</body></html>

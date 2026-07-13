@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  .card { padding: 24px 28px; }
+  .row { display: flex; gap: 12px; align-items: stretch; }
+  .swatch {
+    flex: 1; min-height: 92px; border-radius: var(--r-md);
+    padding: 12px 14px; display: flex; flex-direction: column; justify-content: space-between;
+    border: 1px solid var(--border-subtle);
+    font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.04em;
+  }
+  .swatch .name { font-weight: 600; font-size: 12px; }
+  .swatch .hex  { opacity: 0.85; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="row">
+    <div class="swatch" style="background: var(--uv-navy); color: var(--uv-white);">
+      <span class="name">Navy / Primary</span>
+      <span class="hex">#002859</span>
+    </div>
+    <div class="swatch" style="background: var(--uv-green-400); color: var(--uv-navy);">
+      <span class="name">Green / Accent</span>
+      <span class="hex">#60C26A</span>
+    </div>
+    <div class="swatch" style="background: var(--uv-paper); color: var(--uv-navy); border-color: var(--border-default);">
+      <span class="name">Paper / Surface</span>
+      <span class="hex">#FBFBF8</span>
+    </div>
+    <div class="swatch" style="background: var(--uv-ink); color: var(--uv-white);">
+      <span class="name">Ink / Text</span>
+      <span class="hex">#0B0F19</span>
+    </div>
+  </div>
+</div>
+</body></html>

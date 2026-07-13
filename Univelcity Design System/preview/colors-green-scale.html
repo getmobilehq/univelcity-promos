@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  .card { padding: 20px 24px; }
+  .scale { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; }
+  .step { aspect-ratio: 1 / 1.1; border-radius: 8px; display: flex; flex-direction: column; justify-content: flex-end; padding: 6px 7px;
+          font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.02em; }
+  .step b { font-size: 10px; display: block; }
+  .label { font-family: var(--font-sans); font-weight: 600; font-size: 12px; color: var(--fg-2); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="label">Green scale</div>
+  <div class="scale">
+    <div class="step" style="background: var(--uv-green-50);  color: var(--uv-green-800);"><b>50</b>ECF9EE</div>
+    <div class="step" style="background: var(--uv-green-100); color: var(--uv-green-800);"><b>100</b>CFEFD4</div>
+    <div class="step" style="background: var(--uv-green-200); color: var(--uv-green-800);"><b>200</b>A4E1AC</div>
+    <div class="step" style="background: var(--uv-green-300); color: var(--uv-navy);"><b>300</b>7AD285</div>
+    <div class="step" style="background: var(--uv-green-400); color: var(--uv-navy); outline: 2px solid var(--uv-navy); outline-offset: -2px;"><b>400</b>60C26A</div>
+    <div class="step" style="background: var(--uv-green-500); color: var(--uv-white);"><b>500</b>44A94F</div>
+    <div class="step" style="background: var(--uv-green-600); color: var(--uv-white);"><b>600</b>348B3D</div>
+    <div class="step" style="background: var(--uv-green-700); color: var(--uv-white);"><b>700</b>266C2D</div>
+    <div class="step" style="background: var(--uv-green-800); color: var(--uv-white);"><b>800</b>194D1F</div>
+    <div class="step" style="background: var(--uv-green-900); color: var(--uv-white);"><b>900</b>0E2F12</div>
+  </div>
+</div>
+</body></html>

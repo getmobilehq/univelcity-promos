@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  .card { padding: 20px 24px; }
+  .scale { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; }
+  .step { aspect-ratio: 1 / 1.1; border-radius: 8px; display: flex; flex-direction: column; justify-content: flex-end; padding: 6px 7px;
+          font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.02em; border: 1px solid var(--border-subtle); }
+  .step b { font-size: 10px; display: block; }
+  .label { font-family: var(--font-sans); font-weight: 600; font-size: 12px; color: var(--fg-2); margin-bottom: 8px; letter-spacing: 0.06em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="label">Neutrals — slate + paper</div>
+  <div class="scale">
+    <div class="step" style="background: var(--uv-paper);     color: var(--uv-ink);"><b>paper</b>FBFBF8</div>
+    <div class="step" style="background: var(--uv-slate-50);  color: var(--uv-ink);"><b>50</b>F8FAFC</div>
+    <div class="step" style="background: var(--uv-slate-100); color: var(--uv-ink);"><b>100</b>F1F5F9</div>
+    <div class="step" style="background: var(--uv-slate-200); color: var(--uv-ink);"><b>200</b>E2E8F0</div>
+    <div class="step" style="background: var(--uv-slate-300); color: var(--uv-ink);"><b>300</b>CBD5E1</div>
+    <div class="step" style="background: var(--uv-slate-400); color: var(--uv-white);"><b>400</b>94A3B8</div>
+    <div class="step" style="background: var(--uv-slate-500); color: var(--uv-white);"><b>500</b>64748B</div>
+    <div class="step" style="background: var(--uv-slate-600); color: var(--uv-white);"><b>600</b>475569</div>
+    <div class="step" style="background: var(--uv-graphite);  color: var(--uv-white);"><b>graphite</b>1F2937</div>
+    <div class="step" style="background: var(--uv-ink);       color: var(--uv-white);"><b>ink</b>0B0F19</div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-subtle); }
+  .card { padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .course {
+    background: var(--surface); border-radius: var(--r-xl);
+    padding: 22px 22px 20px; border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-sm); position: relative; overflow: hidden;
+  }
+  .course.featured::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: var(--uv-green-400);
+  }
+  .meta { display: flex; gap: 8px; margin-bottom: 12px; }
+  .pill { font-family: var(--font-sans); font-size: 11px; font-weight: 500;
+          padding: 3px 9px; border-radius: var(--r-pill);
+          background: var(--uv-navy-50); color: var(--uv-navy); letter-spacing: 0.02em; }
+  .pill.green { background: var(--uv-green-50); color: var(--uv-green-700); }
+  h3 { font-family: var(--font-display); font-weight: 600; font-size: 20px;
+       letter-spacing: -0.01em; color: var(--fg-1); margin: 0 0 6px; line-height: 1.2; }
+  p  { font-family: var(--font-sans); font-size: 13px; color: var(--fg-2); margin: 0 0 14px; line-height: 1.5; }
+  .foot { display: flex; align-items: center; justify-content: space-between; }
+  .price { font-family: var(--font-display); font-weight: 700; font-size: 17px; color: var(--fg-1); }
+  .price small { font-family: var(--font-sans); font-weight: 500; font-size: 12px; color: var(--fg-3); }
+  .arrow { width: 32px; height: 32px; border-radius: 50%; background: var(--uv-navy);
+           display: flex; align-items: center; justify-content: center; color: var(--uv-white); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="course featured">
+    <div class="meta"><span class="pill green">● Cohort open</span><span class="pill">14 weeks</span></div>
+    <h3>Frontend Engineering</h3>
+    <p>React, TypeScript, design systems and shipping production UIs with mentors.</p>
+    <div class="foot">
+      <div class="price">₦450k <small>· payment plans</small></div>
+      <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    </div>
+  </div>
+  <div class="course">
+    <div class="meta"><span class="pill">12 weeks</span><span class="pill">Hybrid</span></div>
+    <h3>Cloud & DevOps</h3>
+    <p>AWS, containers, CI/CD and the on‑call habits real teams hire for.</p>
+    <div class="foot">
+      <div class="price">₦520k <small>· payment plans</small></div>
+      <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    </div>
+  </div>
+</div>
+</body></html>

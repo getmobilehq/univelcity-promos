@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  .card { padding: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .tile { border-radius: var(--r-md); padding: 16px; min-height: 96px;
+          display: flex; align-items: center; justify-content: center; }
+  .tile img { max-width: 80%; max-height: 60px; object-fit: contain; }
+  .navy   { background: var(--uv-navy); }
+  .paper  { background: var(--uv-paper); border: 1px solid var(--border-subtle); }
+  .green  { background: var(--uv-green-400); }
+  .ink    { background: var(--uv-ink); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="tile paper"><img src="../assets/logo-wordmark-bicolor.png" alt="Univelcity bicolor wordmark"/></div>
+  <div class="tile navy"><img src="../assets/logo-shield-green-white.png" alt="Univelcity shield green/white"/></div>
+  <div class="tile paper"><img src="../assets/logo-stacked-bicolor.png" alt="Univelcity stacked"/></div>
+  <div class="tile ink"><img src="../assets/logo-shield-green-white.png" alt="Shield on dark"/></div>
+</div>
+</body></html>

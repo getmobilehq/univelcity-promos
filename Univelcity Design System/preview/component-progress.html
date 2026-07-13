@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  .card { padding: 22px 28px; display: flex; flex-direction: column; gap: 14px; }
+  .row { display: flex; align-items: center; gap: 16px; }
+  .meta { font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); width: 80px; flex-shrink: 0; letter-spacing: 0.04em; }
+  .bar  { width: 240px; height: 6px; border-radius: var(--r-pill); background: var(--uv-slate-200); overflow: hidden; }
+  .bar > i { display: block; height: 100%; background: var(--uv-green-400); border-radius: inherit; }
+  .pct  { font-family: var(--font-mono); font-size: 12px; color: var(--fg-2); }
+
+  .ring { width: 56px; height: 56px; }
+  .toggle { width: 44px; height: 24px; background: var(--uv-slate-300); border-radius: var(--r-pill); position: relative; transition: background var(--dur-base) var(--ease-out); }
+  .toggle::after { content: ""; position: absolute; top: 2px; left: 2px; width: 20px; height: 20px; background: white; border-radius: 50%; box-shadow: var(--shadow-sm); transition: all var(--dur-base) var(--ease-out); }
+  .toggle.on { background: var(--uv-green-500); }
+  .toggle.on::after { left: 22px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="row"><div class="meta">25%</div><div class="bar"><i style="width: 25%;"></i></div><div class="pct">Week 4 of 14</div></div>
+  <div class="row"><div class="meta">62%</div><div class="bar"><i style="width: 62%;"></i></div><div class="pct">Capstone in progress</div></div>
+  <div class="row"><div class="meta">100%</div><div class="bar"><i style="width: 100%;"></i></div><div class="pct">Track complete · graduated</div></div>
+  <div class="row" style="gap:24px;">
+    <svg class="ring" viewBox="0 0 36 36">
+      <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--uv-slate-200)" stroke-width="3"/>
+      <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--uv-green-500)" stroke-width="3" stroke-linecap="round"
+              stroke-dasharray="97.4" stroke-dashoffset="34" transform="rotate(-90 18 18)"/>
+      <text x="18" y="22" text-anchor="middle" font-family="JetBrains Mono" font-size="9" font-weight="600" fill="var(--fg-1)">65%</text>
+    </svg>
+    <div class="toggle on"></div>
+    <div class="toggle"></div>
+    <div class="pct">Toggles · ring</div>
+  </div>
+</div>
+</body></html>

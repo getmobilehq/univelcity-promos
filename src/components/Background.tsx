@@ -2,9 +2,13 @@ import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { brand } from "../data/brand";
 
+/**
+ * Inverse hero surface: flat navy with subtle shield-diagonal motif
+ * (design system §3 Backgrounds — 4–6% white diagonals on navy).
+ */
 export const Background: React.FC = () => {
   const frame = useCurrentFrame();
-  const drift = interpolate(frame, [0, 450], [0, 40]);
+  const drift = interpolate(frame, [0, 450], [0, 24]);
 
   return (
     <AbsoluteFill
@@ -13,43 +17,62 @@ export const Background: React.FC = () => {
         overflow: "hidden",
       }}
     >
-      <div
-        style={{
-          position: "absolute",
-          width: 720,
-          height: 720,
-          borderRadius: "50%",
-          background: `radial-gradient(circle, ${brand.colors.accent}55 0%, transparent 70%)`,
-          top: -180 + drift * 0.3,
-          right: -120,
-          filter: "blur(8px)",
-        }}
-      />
-      <div
-        style={{
-          position: "absolute",
-          width: 520,
-          height: 520,
-          borderRadius: "50%",
-          background: `radial-gradient(circle, ${brand.colors.accentHot}33 0%, transparent 70%)`,
-          bottom: -120 - drift * 0.2,
-          left: -80,
-          filter: "blur(10px)",
-        }}
-      />
+      {/* Soft depth: navy → deeper navy only (no green→navy gradients) */}
       <AbsoluteFill
         style={{
-          background:
-            "linear-gradient(180deg, rgba(7,7,10,0.15) 0%, rgba(7,7,10,0.75) 100%)",
+          background: `linear-gradient(180deg, ${brand.colors.navy} 0%, ${brand.colors.bgDeep} 100%)`,
         }}
       />
+
+      {/* Subtle green bloom — low opacity, not a brand gradient */}
+      <div
+        style={{
+          position: "absolute",
+          width: 640,
+          height: 640,
+          borderRadius: "50%",
+          background: `radial-gradient(circle, ${brand.colors.green}22 0%, transparent 68%)`,
+          top: -200 + drift * 0.25,
+          right: -140,
+        }}
+      />
+
+      {/* Shield diagonals motif */}
+      <AbsoluteFill
+        style={{
+          opacity: 0.05,
+          backgroundImage: `repeating-linear-gradient(
+            -32deg,
+            ${brand.colors.white} 0px,
+            ${brand.colors.white} 2px,
+            transparent 2px,
+            transparent 28px
+          )`,
+        }}
+      />
+
+      {/* Frame */}
       <div
         style={{
           position: "absolute",
           inset: 48,
           border: `1px solid ${brand.colors.line}`,
-          borderRadius: 28,
+          borderRadius: brand.radii["2xl"],
           pointerEvents: "none",
+        }}
+      />
+
+      {/* Green velocity tick — top edge accent tab */}
+      <div
+        style={{
+          position: "absolute",
+          top: 48,
+          left: "50%",
+          transform: "translateX(-50%)",
+          width: 72,
+          height: 3,
+          borderRadius: 2,
+          background: brand.colors.green,
         }}
       />
     </AbsoluteFill>

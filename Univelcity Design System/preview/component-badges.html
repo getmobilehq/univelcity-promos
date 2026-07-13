@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../colors_and_type.css" />
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg); }
+  .card { padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .badge {
+    font-family: var(--font-sans); font-weight: 500; font-size: 12px;
+    padding: 5px 11px; border-radius: var(--r-pill);
+    display: inline-flex; align-items: center; gap: 6px;
+    letter-spacing: 0.01em;
+  }
+  .pip { width: 6px; height: 6px; border-radius: 50%; }
+  .b-success { background: var(--uv-green-50); color: var(--uv-green-700); }
+  .b-success .pip { background: var(--uv-green-500); }
+  .b-info { background: var(--uv-navy-50); color: var(--uv-navy); }
+  .b-info .pip { background: var(--uv-navy); }
+  .b-warn { background: var(--uv-warning-soft); color: #8A5A00; }
+  .b-warn .pip { background: var(--uv-warning); }
+  .b-danger { background: var(--uv-danger-soft); color: #A51E22; }
+  .b-danger .pip { background: var(--uv-danger); }
+  .b-neutral { background: var(--uv-slate-100); color: var(--fg-2); }
+  .b-neutral .pip { background: var(--fg-3); }
+  .b-solid { background: var(--uv-navy); color: var(--uv-white); }
+  .chip {
+    font-family: var(--font-sans); font-weight: 500; font-size: 13px;
+    padding: 6px 14px; border-radius: var(--r-pill);
+    background: var(--surface); border: 1px solid var(--border-default); color: var(--fg-1);
+  }
+  .chip.active { background: var(--uv-navy); color: var(--uv-white); border-color: var(--uv-navy); }
+</style>
+</head>
+<body>
+<div class="card">
+  <span class="badge b-success"><span class="pip"></span> Cohort open</span>
+  <span class="badge b-info"><span class="pip"></span> 14 weeks</span>
+  <span class="badge b-warn"><span class="pip"></span> 3 seats left</span>
+  <span class="badge b-danger"><span class="pip"></span> Closed</span>
+  <span class="badge b-neutral"><span class="pip"></span> Draft</span>
+  <span class="badge b-solid">Featured</span>
+  <span class="chip active">All</span>
+  <span class="chip">Frontend</span>
+  <span class="chip">Backend</span>
+  <span class="chip">Data</span>
+  <span class="chip">Cloud</span>
+</div>
+</body></html>

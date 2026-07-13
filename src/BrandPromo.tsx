@@ -8,7 +8,9 @@ import {
 } from "remotion";
 import { Background } from "./components/Background";
 import { FadeIn } from "./components/FadeIn";
+import { Logo } from "./components/Logo";
 import { brand } from "./data/brand";
+import "./fonts";
 
 const lines = [
   "Your skills should change too.",
@@ -27,7 +29,9 @@ export const BrandPromo: React.FC = () => {
   });
 
   return (
-    <AbsoluteFill style={{ fontFamily: brand.fonts.sans, color: brand.colors.text }}>
+    <AbsoluteFill
+      style={{ fontFamily: brand.fonts.sans, color: brand.colors.text }}
+    >
       <Background />
 
       <AbsoluteFill
@@ -39,15 +43,16 @@ export const BrandPromo: React.FC = () => {
         }}
       >
         <FadeIn delay={0}>
-          <div style={{ display: "flex", alignItems: "baseline", gap: 16 }}>
-            <span style={{ fontSize: 36, fontWeight: 700, letterSpacing: "-0.03em" }}>
-              {brand.name}
-            </span>
+          <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+            <Logo height={48} />
             <span
               style={{
                 fontFamily: brand.fonts.mono,
-                fontSize: 22,
-                color: brand.colors.accentHot,
+                fontSize: 18,
+                fontWeight: 600,
+                letterSpacing: "0.4em",
+                textTransform: "uppercase",
+                color: brand.colors.green,
               }}
             >
               {brand.formula}
@@ -60,14 +65,17 @@ export const BrandPromo: React.FC = () => {
             <div
               style={{
                 fontFamily: brand.fonts.mono,
-                fontSize: 28,
-                color: brand.colors.accentHot,
+                fontSize: 20,
+                fontWeight: 600,
+                letterSpacing: "0.12em",
+                textTransform: "uppercase",
+                color: brand.colors.green,
                 marginBottom: 28,
-                transform: `scale(${interpolate(formulaScale, [0, 1], [0.9, 1])})`,
+                transform: `scale(${interpolate(formulaScale, [0, 1], [0.92, 1])})`,
                 transformOrigin: "left center",
               }}
             >
-              The world is changing.
+              The world is changing
             </div>
           </FadeIn>
 
@@ -75,11 +83,13 @@ export const BrandPromo: React.FC = () => {
             <FadeIn key={line} delay={30 + i * 28} y={36}>
               <div
                 style={{
-                  fontSize: 72,
+                  fontFamily: brand.fonts.display,
+                  fontSize: 68,
                   fontWeight: 700,
-                  letterSpacing: "-0.04em",
-                  lineHeight: 1.12,
-                  marginBottom: 8,
+                  letterSpacing: "-0.035em",
+                  lineHeight: 1.08,
+                  marginBottom: 6,
+                  fontVariationSettings: '"opsz" 72',
                 }}
               >
                 {line}
@@ -91,13 +101,14 @@ export const BrandPromo: React.FC = () => {
             <p
               style={{
                 marginTop: 36,
-                fontSize: 32,
-                lineHeight: 1.4,
+                fontSize: 30,
+                lineHeight: 1.45,
                 color: brand.colors.textMuted,
                 maxWidth: 860,
               }}
             >
-              Learn to build with AI live, hands-on, taught by people who ship it.
+              Learn to build with AI live, hands-on, taught by people who ship
+              it.
             </p>
           </FadeIn>
         </div>
@@ -112,12 +123,13 @@ export const BrandPromo: React.FC = () => {
           <FadeIn delay={200}>
             <div
               style={{
-                background: brand.colors.text,
-                color: brand.colors.bg,
-                padding: "22px 36px",
-                borderRadius: 999,
-                fontSize: 28,
-                fontWeight: 650,
+                background: brand.colors.ctaBg,
+                color: brand.colors.ctaText,
+                padding: "20px 34px",
+                borderRadius: brand.radii.md,
+                fontSize: 26,
+                fontWeight: 600,
+                boxShadow: "0 12px 32px rgba(96, 194, 106, 0.28)",
               }}
             >
               Browse courses
@@ -126,9 +138,9 @@ export const BrandPromo: React.FC = () => {
           <FadeIn delay={220}>
             <div
               style={{
-                fontSize: 28,
+                fontSize: 26,
                 fontWeight: 600,
-                color: brand.colors.accentHot,
+                color: brand.colors.green,
               }}
             >
               {brand.siteLabel}
