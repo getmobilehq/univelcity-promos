@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { brand } from "../data/brand";
+import { useFormat } from "../layout";
 
 /**
  * Inverse hero surface: flat navy with subtle shield-diagonal motif
@@ -8,6 +9,7 @@ import { brand } from "../data/brand";
  */
 export const Background: React.FC = () => {
   const frame = useCurrentFrame();
+  const { frameInset, portrait } = useFormat();
   const drift = interpolate(frame, [0, 450], [0, 24]);
 
   return (
@@ -17,27 +19,24 @@ export const Background: React.FC = () => {
         overflow: "hidden",
       }}
     >
-      {/* Soft depth: navy → deeper navy only (no green→navy gradients) */}
       <AbsoluteFill
         style={{
           background: `linear-gradient(180deg, ${brand.colors.navy} 0%, ${brand.colors.bgDeep} 100%)`,
         }}
       />
 
-      {/* Subtle green bloom — low opacity, not a brand gradient */}
       <div
         style={{
           position: "absolute",
-          width: 640,
-          height: 640,
+          width: portrait ? 520 : 640,
+          height: portrait ? 520 : 640,
           borderRadius: "50%",
           background: `radial-gradient(circle, ${brand.colors.green}22 0%, transparent 68%)`,
           top: -200 + drift * 0.25,
-          right: -140,
+          right: portrait ? -100 : -140,
         }}
       />
 
-      {/* Shield diagonals motif */}
       <AbsoluteFill
         style={{
           opacity: 0.05,
@@ -51,22 +50,20 @@ export const Background: React.FC = () => {
         }}
       />
 
-      {/* Frame */}
       <div
         style={{
           position: "absolute",
-          inset: 48,
+          inset: frameInset,
           border: `1px solid ${brand.colors.line}`,
           borderRadius: brand.radii["2xl"],
           pointerEvents: "none",
         }}
       />
 
-      {/* Green velocity tick — top edge accent tab */}
       <div
         style={{
           position: "absolute",
-          top: 48,
+          top: frameInset,
           left: "50%",
           transform: "translateX(-50%)",
           width: 72,

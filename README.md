@@ -14,12 +14,18 @@ npm run dev          # Remotion Studio — preview & scrub
 ## Render
 
 ```bash
-# One composition
+# One composition — 16:9
 npx remotion render BrandPromo out/brand-promo.mp4
 npx remotion render Course-vibe-coding out/course-vibe-coding.mp4
 
-# All (brand + 6 courses)
-npm run render:all
+# One composition — 9:16 (Stories / Reels / TikTok)
+npx remotion render BrandPromo-9x16 out/brand-promo-9x16.mp4
+npx remotion render Course-vibe-coding-9x16 out/course-vibe-coding-9x16.mp4
+
+# Batch
+npm run render:all         # 16:9 + 9:16 (14 files)
+npm run render:landscape   # 16:9 only
+npm run render:portrait    # 9:16 only
 ```
 
 Outputs land in `out/`.
@@ -40,15 +46,19 @@ When the custom domain goes live, update `siteUrl` / `siteLabel` in `brand.ts` a
 
 ## Compositions
 
-| ID | Length | Use |
-|----|--------|-----|
-| `BrandPromo` | 15s | General brand / traffic |
-| `Course-vibe-coding` | 15s | Course promo |
-| `Course-ai-product-management` | 15s | … |
-| `Course-ai-engineering` | 15s | … |
-| `Course-advanced-ai-agents` | 15s | … |
-| `Course-ai-evals` | 15s | … |
-| `Course-ai-architect` | 15s | … |
+Each piece exists in **16:9** (`1920×1080`) and **9:16** (`1080×1920`). Portrait IDs append `-9x16`.
+
+| ID (16:9) | ID (9:16) | Length |
+|-----------|-----------|--------|
+| `BrandPromo` | `BrandPromo-9x16` | 15s |
+| `Course-vibe-coding` | `Course-vibe-coding-9x16` | 15s |
+| `Course-ai-product-management` | `…-9x16` | 15s |
+| `Course-ai-engineering` | `…-9x16` | 15s |
+| `Course-advanced-ai-agents` | `…-9x16` | 15s |
+| `Course-ai-evals` | `…-9x16` | 15s |
+| `Course-ai-architect` | `…-9x16` | 15s |
+
+Layouts adapt via `src/layout.ts` (`useFormat()`).
 
 ## Notes
 

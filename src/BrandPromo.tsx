@@ -10,6 +10,7 @@ import { Background } from "./components/Background";
 import { FadeIn } from "./components/FadeIn";
 import { Logo } from "./components/Logo";
 import { brand } from "./data/brand";
+import { useFormat } from "./layout";
 import "./fonts";
 
 const lines = [
@@ -21,6 +22,7 @@ const lines = [
 export const BrandPromo: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const f = useFormat();
 
   const formulaScale = spring({
     frame,
@@ -36,19 +38,26 @@ export const BrandPromo: React.FC = () => {
 
       <AbsoluteFill
         style={{
-          padding: 88,
+          padding: f.padding,
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
         }}
       >
         <FadeIn delay={0}>
-          <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-            <Logo height={48} />
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: f.topGap,
+              flexWrap: "wrap",
+            }}
+          >
+            <Logo height={f.logoHeight} />
             <span
               style={{
                 fontFamily: brand.fonts.mono,
-                fontSize: 18,
+                fontSize: f.formulaSize,
                 fontWeight: 600,
                 letterSpacing: "0.4em",
                 textTransform: "uppercase",
@@ -65,12 +74,12 @@ export const BrandPromo: React.FC = () => {
             <div
               style={{
                 fontFamily: brand.fonts.mono,
-                fontSize: 20,
+                fontSize: f.eyebrowSize,
                 fontWeight: 600,
                 letterSpacing: "0.12em",
                 textTransform: "uppercase",
                 color: brand.colors.green,
-                marginBottom: 28,
+                marginBottom: f.portrait ? 24 : 28,
                 transform: `scale(${interpolate(formulaScale, [0, 1], [0.92, 1])})`,
                 transformOrigin: "left center",
               }}
@@ -84,10 +93,10 @@ export const BrandPromo: React.FC = () => {
               <div
                 style={{
                   fontFamily: brand.fonts.display,
-                  fontSize: 68,
+                  fontSize: f.brandLineSize,
                   fontWeight: 700,
                   letterSpacing: "-0.035em",
-                  lineHeight: 1.08,
+                  lineHeight: 1.1,
                   marginBottom: 6,
                   fontVariationSettings: '"opsz" 72',
                 }}
@@ -100,11 +109,11 @@ export const BrandPromo: React.FC = () => {
           <FadeIn delay={140}>
             <p
               style={{
-                marginTop: 36,
-                fontSize: 30,
+                marginTop: f.portrait ? 28 : 36,
+                fontSize: f.brandBodySize,
                 lineHeight: 1.45,
                 color: brand.colors.textMuted,
-                maxWidth: 860,
+                maxWidth: f.portrait ? "100%" : 860,
               }}
             >
               Learn to build with AI live, hands-on, taught by people who ship
@@ -116,8 +125,10 @@ export const BrandPromo: React.FC = () => {
         <div
           style={{
             display: "flex",
+            flexDirection: f.portrait ? "column" : "row",
             justifyContent: "space-between",
-            alignItems: "center",
+            alignItems: f.portrait ? "stretch" : "center",
+            gap: f.portrait ? 24 : 0,
           }}
         >
           <FadeIn delay={200}>
@@ -125,11 +136,14 @@ export const BrandPromo: React.FC = () => {
               style={{
                 background: brand.colors.ctaBg,
                 color: brand.colors.ctaText,
-                padding: "20px 34px",
+                padding: f.ctaPad,
                 borderRadius: brand.radii.md,
-                fontSize: 26,
+                fontSize: f.ctaSize,
                 fontWeight: 600,
                 boxShadow: "0 12px 32px rgba(96, 194, 106, 0.28)",
+                textAlign: f.portrait ? "center" : "left",
+                width: f.portrait ? "100%" : "auto",
+                boxSizing: "border-box",
               }}
             >
               Browse courses
@@ -138,9 +152,10 @@ export const BrandPromo: React.FC = () => {
           <FadeIn delay={220}>
             <div
               style={{
-                fontSize: 26,
+                fontSize: f.ctaSize,
                 fontWeight: 600,
                 color: brand.colors.green,
+                textAlign: f.portrait ? "center" : "right",
               }}
             >
               {brand.siteLabel}

@@ -28,7 +28,10 @@
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
     "render:brand": "remotion render BrandPromo out/brand-promo.mp4",
+    "render:brand:9x16": "remotion render BrandPromo-9x16 out/brand-promo-9x16.mp4",
     "render:course": "remotion render",
+    "render:landscape": "node scripts/render-all.mjs --landscape",
+    "render:portrait": "node scripts/render-all.mjs --portrait",
     "render:all": "node scripts/render-all.mjs"
   },
   "sideEffects": [

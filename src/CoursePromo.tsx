@@ -10,6 +10,7 @@ import { Background } from "./components/Background";
 import { FadeIn } from "./components/FadeIn";
 import { Logo } from "./components/Logo";
 import { brand, type Course } from "./data/brand";
+import { useFormat } from "./layout";
 import "./fonts";
 
 export type CoursePromoProps = {
@@ -19,6 +20,7 @@ export type CoursePromoProps = {
 export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
+  const f = useFormat();
 
   const endHold = spring({
     frame: frame - (durationInFrames - 35),
@@ -44,7 +46,7 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
 
       <AbsoluteFill
         style={{
-          padding: 88,
+          padding: f.padding,
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
@@ -54,17 +56,26 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
         <div
           style={{
             display: "flex",
+            flexDirection: f.portrait ? "column" : "row",
             justifyContent: "space-between",
-            alignItems: "center",
+            alignItems: f.portrait ? "flex-start" : "center",
+            gap: f.portrait ? 20 : 0,
           }}
         >
           <FadeIn delay={0}>
-            <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-              <Logo height={44} />
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: f.topGap,
+                flexWrap: "wrap",
+              }}
+            >
+              <Logo height={f.logoHeight} />
               <span
                 style={{
                   fontFamily: brand.fonts.mono,
-                  fontSize: 18,
+                  fontSize: f.formulaSize,
                   fontWeight: 600,
                   letterSpacing: "0.4em",
                   textTransform: "uppercase",
@@ -79,7 +90,7 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
           <FadeIn delay={4}>
             <div
               style={{
-                fontSize: 18,
+                fontSize: f.eyebrowSize,
                 fontWeight: 600,
                 color: brand.colors.textSoft,
                 letterSpacing: "0.12em",
@@ -92,21 +103,23 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
         </div>
 
         {/* Main copy */}
-        <div style={{ maxWidth: 960 }}>
+        <div style={{ maxWidth: f.portrait ? "100%" : 960 }}>
           <FadeIn delay={12}>
             <div
               style={{
                 display: "flex",
                 gap: 12,
                 alignItems: "center",
-                marginBottom: 28,
+                marginBottom: f.portrait ? 24 : 28,
                 flexWrap: "wrap",
               }}
             >
-              <Pill label={course.track} />
-              <Pill label={course.level} muted />
-              <Pill label={course.duration} muted />
-              {course.isNew ? <Pill label="New" accent /> : null}
+              <Pill label={course.track} size={f.pillSize} />
+              <Pill label={course.level} muted size={f.pillSize} />
+              <Pill label={course.duration} muted size={f.pillSize} />
+              {course.isNew ? (
+                <Pill label="New" accent size={f.pillSize} />
+              ) : null}
             </div>
           </FadeIn>
 
@@ -115,11 +128,11 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
               style={{
                 margin: 0,
                 fontFamily: brand.fonts.display,
-                fontSize: 96,
-                lineHeight: 1.02,
+                fontSize: f.titleSize,
+                lineHeight: 1.05,
                 fontWeight: 700,
                 letterSpacing: "-0.035em",
-                maxWidth: 920,
+                maxWidth: f.portrait ? "100%" : 920,
                 fontVariationSettings: '"opsz" 72',
               }}
             >
@@ -130,11 +143,11 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
           <FadeIn delay={42}>
             <p
               style={{
-                margin: "28px 0 0",
-                fontSize: 32,
+                margin: f.portrait ? "24px 0 0" : "28px 0 0",
+                fontSize: f.bodySize,
                 lineHeight: 1.4,
                 color: brand.colors.textMuted,
-                maxWidth: 820,
+                maxWidth: f.portrait ? "100%" : 820,
                 fontWeight: 400,
               }}
             >
@@ -147,9 +160,10 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
         <div
           style={{
             display: "flex",
+            flexDirection: f.portrait ? "column" : "row",
             justifyContent: "space-between",
-            alignItems: "flex-end",
-            gap: 24,
+            alignItems: f.portrait ? "stretch" : "flex-end",
+            gap: f.portrait ? 28 : 24,
           }}
         >
           <FadeIn delay={250} y={20}>
@@ -159,12 +173,15 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
                 transformOrigin: "left bottom",
                 background: brand.colors.ctaBg,
                 color: brand.colors.ctaText,
-                padding: "20px 34px",
+                padding: f.ctaPad,
                 borderRadius: brand.radii.md,
-                fontSize: 26,
+                fontSize: f.ctaSize,
                 fontWeight: 600,
                 letterSpacing: "-0.01em",
                 boxShadow: "0 12px 32px rgba(96, 194, 106, 0.28)",
+                textAlign: f.portrait ? "center" : "left",
+                width: f.portrait ? "100%" : "auto",
+                boxSizing: "border-box",
               }}
             >
               {course.cta}
@@ -172,10 +189,10 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
           </FadeIn>
 
           <FadeIn delay={265}>
-            <div style={{ textAlign: "right" }}>
+            <div style={{ textAlign: f.portrait ? "left" : "right" }}>
               <div
                 style={{
-                  fontSize: 18,
+                  fontSize: f.eyebrowSize,
                   fontWeight: 600,
                   letterSpacing: "0.12em",
                   textTransform: "uppercase",
@@ -187,10 +204,11 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({ course }) => {
               </div>
               <div
                 style={{
-                  fontSize: 24,
+                  fontSize: f.urlSize,
                   fontWeight: 600,
                   color: brand.colors.green,
                   opacity: interpolate(endHold, [0, 1], [0.85, 1]),
+                  wordBreak: "break-all",
                 }}
               >
                 {course.url}
@@ -207,7 +225,8 @@ const Pill: React.FC<{
   label: string;
   muted?: boolean;
   accent?: boolean;
-}> = ({ label, muted, accent }) => {
+  size?: number;
+}> = ({ label, muted, accent, size = 18 }) => {
   const background = accent
     ? brand.colors.accentSoft
     : muted
@@ -229,7 +248,7 @@ const Pill: React.FC<{
         borderRadius: brand.radii.pill,
         background,
         color,
-        fontSize: 18,
+        fontSize: size,
         fontWeight: 600,
         letterSpacing: "0.04em",
         textTransform: "uppercase",
