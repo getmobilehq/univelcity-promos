@@ -9,8 +9,9 @@ import { useFormat } from "../layout";
  */
 export const Background: React.FC = () => {
   const frame = useCurrentFrame();
-  const { frameInset, portrait } = useFormat();
+  const { frameInset, portrait, square, width } = useFormat();
   const drift = interpolate(frame, [0, 450], [0, 24]);
+  const blob = portrait || square ? Math.min(520, width * 0.55) : 640;
 
   return (
     <AbsoluteFill
@@ -28,12 +29,12 @@ export const Background: React.FC = () => {
       <div
         style={{
           position: "absolute",
-          width: portrait ? 520 : 640,
-          height: portrait ? 520 : 640,
+          width: blob,
+          height: blob,
           borderRadius: "50%",
           background: `radial-gradient(circle, ${brand.colors.green}22 0%, transparent 68%)`,
           top: -200 + drift * 0.25,
-          right: portrait ? -100 : -140,
+          right: portrait || square ? -100 : -140,
         }}
       />
 

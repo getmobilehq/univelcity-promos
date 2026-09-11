@@ -27,12 +27,16 @@
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
-    "render:brand": "remotion render BrandPromo out/brand-promo.mp4",
-    "render:brand:9x16": "remotion render BrandPromo-9x16 out/brand-promo-9x16.mp4",
+    "render:meta": "node scripts/render-all.mjs",
+    "render:all": "node scripts/render-all.mjs",
+    "render:reel": "node scripts/render-all.mjs --format=reel",
+    "render:feed": "node scripts/render-all.mjs --format=feed-45,feed-11",
+    "render:landscape": "node scripts/render-all.mjs --format=landscape",
+    "render:brand": "remotion render BrandPromo-landscape out/meta/landscape/brand-promo.mp4",
+    "render:brand:reel": "remotion render BrandPromo-reel out/meta/reel/brand-promo.mp4",
     "render:course": "remotion render",
-    "render:landscape": "node scripts/render-all.mjs --landscape",
-    "render:portrait": "node scripts/render-all.mjs --portrait",
-    "render:all": "node scripts/render-all.mjs"
+    "audio:generate": "node scripts/generate-audio.mjs",
+    "audio:force": "node scripts/generate-audio.mjs --force"
   },
   "sideEffects": [
     "*.css"

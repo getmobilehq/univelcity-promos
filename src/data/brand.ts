@@ -79,4 +79,6 @@ export type Course = {
   cta: string;
   url: string;
   isNew: boolean;
+  /** Optional ElevenLabs script override (~12–14s spoken). */
+  voiceover?: string;
 };

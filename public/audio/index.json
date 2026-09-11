@@ -1,0 +1,50 @@
+{
+  "provider": "elevenlabs",
+  "voiceId": "21m00Tcm4TlvDq8ikWAM",
+  "modelId": "eleven_multilingual_v2",
+  "generatedAt": "2026-07-19T18:25:51.382Z",
+  "assets": [
+    {
+      "id": "brand",
+      "file": "audio/brand.mp3",
+      "hash": "86111c90e2b62a44",
+      "skipped": true
+    },
+    {
+      "id": "vibe-coding",
+      "file": "audio/course-vibe-coding.mp3",
+      "hash": "cd22f3822353335d",
+      "skipped": true
+    },
+    {
+      "id": "ai-product-management",
+      "file": "audio/course-ai-product-management.mp3",
+      "hash": "3a7d31120cb40255",
+      "skipped": true
+    },
+    {
+      "id": "ai-engineering",
+      "file": "audio/course-ai-engineering.mp3",
+      "hash": "fed658b19b668ec9",
+      "skipped": true
+    },
+    {
+      "id": "advanced-ai-agents",
+      "file": "audio/course-advanced-ai-agents.mp3",
+      "hash": "fc7aa31b831fcbbd",
+      "skipped": true
+    },
+    {
+      "id": "ai-evals",
+      "file": "audio/course-ai-evals.mp3",
+      "hash": "60b781d8d5c9a80d",
+      "skipped": true
+    },
+    {
+      "id": "ai-architect",
+      "file": "audio/course-ai-architect.mp3",
+      "hash": "297cb52f67f9deb3",
+      "skipped": true
+    }
+  ]
+}

@@ -6,70 +6,60 @@ import { BrandPromo } from "./BrandPromo";
 import { CoursePromo, type CoursePromoProps } from "./CoursePromo";
 import courses from "./data/courses.json";
 import type { Course } from "./data/brand";
-
-const FPS = 30;
-const COURSE_DURATION = 15 * FPS; // 15s
-const BRAND_DURATION = 15 * FPS;
-
-/** YouTube / landscape ads */
-const LANDSCAPE = { width: 1920, height: 1080 } as const;
-/** Stories / Reels / TikTok */
-const PORTRAIT = { width: 1080, height: 1920 } as const;
+import {
+  FORMAT_ORDER,
+  FORMATS,
+  PROMO_DURATION_FRAMES,
+  FPS,
+  compositionId,
+  type FormatId,
+} from "./formats";
 
 const typedCourses = courses as Course[];
+
+const brandDefaults = {
+  showSafeZones: false as boolean,
+  withVoiceover: true as boolean,
+};
+const courseDefaults = (course: Course) =>
+  ({
+    course,
+    showSafeZones: false,
+    withVoiceover: true,
+  }) satisfies CoursePromoProps;
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
-      {/* —— 16:9 —— */}
-      <Composition
-        id="BrandPromo"
-        component={BrandPromo}
-        durationInFrames={BRAND_DURATION}
-        fps={FPS}
-        {...LANDSCAPE}
-      />
+      {FORMAT_ORDER.map((formatId: FormatId) => {
+        const format = FORMATS[formatId];
+        return (
+          <React.Fragment key={formatId}>
+            <Composition
+              id={compositionId("BrandPromo", format)}
+              component={BrandPromo}
+              durationInFrames={PROMO_DURATION_FRAMES}
+              fps={FPS}
+              width={format.width}
+              height={format.height}
+              defaultProps={brandDefaults}
+            />
 
-      {typedCourses.map((course) => (
-        <Composition
-          key={course.id}
-          id={`Course-${course.id}`}
-          component={CoursePromo}
-          durationInFrames={COURSE_DURATION}
-          fps={FPS}
-          {...LANDSCAPE}
-          defaultProps={
-            {
-              course,
-            } satisfies CoursePromoProps
-          }
-        />
-      ))}
-
-      {/* —— 9:16 —— */}
-      <Composition
-        id="BrandPromo-9x16"
-        component={BrandPromo}
-        durationInFrames={BRAND_DURATION}
-        fps={FPS}
-        {...PORTRAIT}
-      />
-
-      {typedCourses.map((course) => (
-        <Composition
-          key={`${course.id}-9x16`}
-          id={`Course-${course.id}-9x16`}
-          component={CoursePromo}
-          durationInFrames={COURSE_DURATION}
-          fps={FPS}
-          {...PORTRAIT}
-          defaultProps={
-            {
-              course,
-            } satisfies CoursePromoProps
-          }
-        />
-      ))}
+            {typedCourses.map((course) => (
+              <Composition
+                key={`${course.id}-${formatId}`}
+                id={compositionId(`Course-${course.id}`, format)}
+                component={CoursePromo}
+                durationInFrames={PROMO_DURATION_FRAMES}
+                fps={FPS}
+                width={format.width}
+                height={format.height}
+                defaultProps={courseDefaults(course)}
+              />
+            ))}
+          </React.Fragment>
+        );
+      })}
     </>
   );
 };

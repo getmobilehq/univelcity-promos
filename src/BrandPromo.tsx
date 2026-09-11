@@ -9,7 +9,10 @@ import {
 import { Background } from "./components/Background";
 import { FadeIn } from "./components/FadeIn";
 import { Logo } from "./components/Logo";
+import { SafeZoneOverlay } from "./components/SafeZoneOverlay";
+import { Voiceover } from "./components/Voiceover";
 import { brand } from "./data/brand";
+import { brandAudioFile } from "./data/voiceovers";
 import { useFormat } from "./layout";
 import "./fonts";
 
@@ -19,7 +22,16 @@ const lines = [
   "Your team should change too.",
 ];
 
-export const BrandPromo: React.FC = () => {
+export type BrandPromoProps = {
+  showSafeZones?: boolean;
+  /** Include ElevenLabs VO (requires public/audio/brand.mp3). Default true. */
+  withVoiceover?: boolean;
+};
+
+export const BrandPromo: React.FC<BrandPromoProps> = ({
+  showSafeZones = false,
+  withVoiceover = true,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const f = useFormat();
@@ -42,6 +54,7 @@ export const BrandPromo: React.FC = () => {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
+          boxSizing: "border-box",
         }}
       >
         <FadeIn delay={0}>
@@ -69,7 +82,7 @@ export const BrandPromo: React.FC = () => {
           </div>
         </FadeIn>
 
-        <div>
+        <div style={{ maxWidth: f.maxCopyWidth }}>
           <FadeIn delay={8}>
             <div
               style={{
@@ -79,7 +92,7 @@ export const BrandPromo: React.FC = () => {
                 letterSpacing: "0.12em",
                 textTransform: "uppercase",
                 color: brand.colors.green,
-                marginBottom: f.portrait ? 24 : 28,
+                marginBottom: f.sectionGap,
                 transform: `scale(${interpolate(formulaScale, [0, 1], [0.92, 1])})`,
                 transformOrigin: "left center",
               }}
@@ -109,11 +122,11 @@ export const BrandPromo: React.FC = () => {
           <FadeIn delay={140}>
             <p
               style={{
-                marginTop: f.portrait ? 28 : 36,
+                marginTop: f.sectionGap + 8,
                 fontSize: f.brandBodySize,
                 lineHeight: 1.45,
                 color: brand.colors.textMuted,
-                maxWidth: f.portrait ? "100%" : 860,
+                maxWidth: f.stackFooter ? "100%" : 860,
               }}
             >
               Learn to build with AI live, hands-on, taught by people who ship
@@ -125,10 +138,10 @@ export const BrandPromo: React.FC = () => {
         <div
           style={{
             display: "flex",
-            flexDirection: f.portrait ? "column" : "row",
+            flexDirection: f.stackFooter ? "column" : "row",
             justifyContent: "space-between",
-            alignItems: f.portrait ? "stretch" : "center",
-            gap: f.portrait ? 24 : 0,
+            alignItems: f.stackFooter ? "stretch" : "center",
+            gap: f.stackFooter ? f.sectionGap : 0,
           }}
         >
           <FadeIn delay={200}>
@@ -141,8 +154,8 @@ export const BrandPromo: React.FC = () => {
                 fontSize: f.ctaSize,
                 fontWeight: 600,
                 boxShadow: "0 12px 32px rgba(96, 194, 106, 0.28)",
-                textAlign: f.portrait ? "center" : "left",
-                width: f.portrait ? "100%" : "auto",
+                textAlign: f.stackFooter ? "center" : "left",
+                width: f.stackFooter ? "100%" : "auto",
                 boxSizing: "border-box",
               }}
             >
@@ -155,7 +168,7 @@ export const BrandPromo: React.FC = () => {
                 fontSize: f.ctaSize,
                 fontWeight: 600,
                 color: brand.colors.green,
-                textAlign: f.portrait ? "center" : "right",
+                textAlign: f.stackFooter ? "center" : "right",
               }}
             >
               {brand.siteLabel}
@@ -163,6 +176,9 @@ export const BrandPromo: React.FC = () => {
           </FadeIn>
         </div>
       </AbsoluteFill>
+
+      <Voiceover file={brandAudioFile()} enabled={withVoiceover} />
+      <SafeZoneOverlay visible={showSafeZones} />
     </AbsoluteFill>
   );
 };

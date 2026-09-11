@@ -9,7 +9,8 @@
     "tagline": "Build and ship real apps with AI — no engineering background needed.",
     "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/vibe-coding",
-    "isNew": true
+    "isNew": true,
+    "voiceover": "Vibe Coding. Build and ship real apps with AI — no engineering background needed. Start your application at Univelcity."
   },
   {
     "id": "ai-product-management",
@@ -21,7 +22,8 @@
     "tagline": "Bridge product and AI to ship products that create real value.",
     "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/ai-product-management",
-    "isNew": false
+    "isNew": false,
+    "voiceover": "AI Product Management. Bridge product and AI to ship products that create real value. Start your application at Univelcity."
   },
   {
     "id": "ai-engineering",
@@ -33,7 +35,8 @@
     "tagline": "Build production applications powered by large language models.",
     "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/ai-engineering",
-    "isNew": false
+    "isNew": false,
+    "voiceover": "AI Engineering. Build production applications powered by large language models. Start your application at Univelcity."
   },
   {
     "id": "advanced-ai-agents",
@@ -45,7 +48,8 @@
     "tagline": "Orchestrate multi-agent systems that reason, use tools, and automate real work.",
     "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/advanced-ai-agents",
-    "isNew": true
+    "isNew": true,
+    "voiceover": "Advanced AI Agents. Orchestrate multi-agent systems that reason, use tools, and automate real work. Start your application at Univelcity."
   },
   {
     "id": "ai-evals",
@@ -57,7 +61,8 @@
     "tagline": "Design the evaluation pipelines that make AI reliable enough to ship.",
     "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/ai-evals",
-    "isNew": false
+    "isNew": false,
+    "voiceover": "AI Evals. Design the evaluation pipelines that make AI reliable enough to ship. Start your application at Univelcity."
   },
   {
     "id": "ai-architect",
@@ -69,6 +74,7 @@
     "tagline": "Design production-grade AI systems and make the calls that keep them reliable.",
     "cta": "Start your application",
     "url": "univelcity.netlify.app/courses/ai-architect",
-    "isNew": false
+    "isNew": false,
+    "voiceover": "AI Architect. Design production-grade AI systems and make the calls that keep them reliable. Start your application at Univelcity."
   }
 ]

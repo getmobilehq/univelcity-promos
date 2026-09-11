@@ -1,8 +1,22 @@
-# Univelcity promo videos
+# Univelcity promo videos — Meta package
 
-Tiny [Remotion](https://www.remotion.dev) project that batch-renders **15s landscape (1920×1080)** promos for Univelcity from a JSON course list.
+[Remotion](https://www.remotion.dev) project that batch-renders **15s Meta-ready ads** for Univelcity from a JSON course list.
 
 Site: [univelcity.netlify.app](https://univelcity.netlify.app)
+
+## Formats (full Meta package)
+
+| ID | Size | Aspect | Primary placements |
+|----|------|--------|--------------------|
+| `reel` | 1080×1920 | 9:16 | IG/FB Reels + Stories |
+| `feed-45` | 1080×1350 | 4:5 | IG/FB feed (best real-estate) |
+| `feed-11` | 1080×1080 | 1:1 | Feed / marketplace-friendly |
+| `landscape` | 1920×1080 | 16:9 | In-stream / desktop |
+
+Layouts respect **Meta safe zones** (Reels: ~14% top, ~30% bottom, ~6% sides). Content and CTAs sit inside the safe rect.
+
+Composition IDs: `{BrandPromo|Course-<id>}-{reel|feed-45|feed-11|landscape}`  
+Example: `Course-vibe-coding-reel`, `BrandPromo-feed-45`.
 
 ## Quick start
 
@@ -11,24 +25,40 @@ npm install
 npm run dev          # Remotion Studio — preview & scrub
 ```
 
+In Studio, set prop `showSafeZones: true` on a composition to dim chrome regions.
+
 ## Render
 
 ```bash
-# One composition — 16:9
-npx remotion render BrandPromo out/brand-promo.mp4
-npx remotion render Course-vibe-coding out/course-vibe-coding.mp4
+# Full Meta package (28 files + manifest)
+npm run render:meta
 
-# One composition — 9:16 (Stories / Reels / TikTok)
-npx remotion render BrandPromo-9x16 out/brand-promo-9x16.mp4
-npx remotion render Course-vibe-coding-9x16 out/course-vibe-coding-9x16.mp4
+# By format family
+npm run render:reel
+npm run render:feed
+npm run render:landscape
 
-# Batch
-npm run render:all         # 16:9 + 9:16 (14 files)
-npm run render:landscape   # 16:9 only
-npm run render:portrait    # 9:16 only
+# One format
+npm run render:meta -- --format=reel
+npm run render:meta -- --format=feed-45,feed-11
+
+# One composition
+npx remotion render BrandPromo-reel out/meta/reel/brand-promo.mp4
+npx remotion render Course-vibe-coding-feed-45 out/meta/feed-45/course-vibe-coding.mp4
 ```
 
-Outputs land in `out/`.
+Outputs:
+
+```
+out/meta/
+  reel/
+  feed-45/
+  feed-11/
+  landscape/
+  manifest.json
+```
+
+`manifest.json` lists every asset with size, placements, duration, codec, and a short content hash — ready for a future Ads Manager / publish adapter.
 
 ## Edit content
 
@@ -36,32 +66,53 @@ Outputs land in `out/`.
 |------|----------------|
 | `src/data/courses.json` | Course title, tagline, duration, URL, badges |
 | `src/data/brand.ts` | Tokens mapped from the design system |
+| `src/formats.ts` | Resolutions, safe insets, placement tags |
 | `src/CoursePromo.tsx` | Course ad layout / motion |
 | `src/BrandPromo.tsx` | Brand hero layout / motion |
 | `Univelcity Design System/` | Canonical brand kit (colors, type, logos) |
 
-Brand colors and type follow **Univelcity Design System v2026.1**: navy `#002859`, green `#60C26A`, Bricolage Grotesque + Inter + JetBrains Mono, formula `A = V / T`. Logos are copied into `public/` for rendering.
+Brand colors and type follow **Univelcity Design System v2026.1**: navy `#002859`, green `#60C26A`, Bricolage Grotesque + Inter + JetBrains Mono, formula `A = V / T`. Logos live in `public/`.
 
 When the custom domain goes live, update `siteUrl` / `siteLabel` in `brand.ts` and each course `url` in `courses.json`.
 
-## Compositions
+## Voiceover (ElevenLabs — Path A)
 
-Each piece exists in **16:9** (`1920×1080`) and **9:16** (`1080×1920`). Portrait IDs append `-9x16`.
+One VO file per creative (shared across all Meta formats). Generated offline, then baked into renders.
 
-| ID (16:9) | ID (9:16) | Length |
-|-----------|-----------|--------|
-| `BrandPromo` | `BrandPromo-9x16` | 15s |
-| `Course-vibe-coding` | `Course-vibe-coding-9x16` | 15s |
-| `Course-ai-product-management` | `…-9x16` | 15s |
-| `Course-ai-engineering` | `…-9x16` | 15s |
-| `Course-advanced-ai-agents` | `…-9x16` | 15s |
-| `Course-ai-evals` | `…-9x16` | 15s |
-| `Course-ai-architect` | `…-9x16` | 15s |
+```bash
+cp .env.example .env   # add ELEVENLABS_API_KEY
+npm run audio:generate           # skip unchanged (content hash)
+npm run audio:force              # regenerate all
+npm run audio:generate -- --only=brand,vibe-coding
+```
 
-Layouts adapt via `src/layout.ts` (`useFormat()`).
+| File | Purpose |
+|------|---------|
+| `src/data/voiceovers.ts` | Brand script + helpers |
+| `src/data/courses.json` → `voiceover` | Per-course script override |
+| `public/audio/*.mp3` | Cached MP3s |
+| `public/audio/*.meta.json` | Hash / voice / model for skip |
+
+Optional env: `ELEVENLABS_VOICE_ID` (default Rachel), `ELEVENLABS_MODEL_ID`.
+
+In Studio, set `withVoiceover: false` to preview silent; `showSafeZones: true` for chrome QA.
+
+**Order:** `audio:generate` → `render:meta`.
+
+## Ad-ready checklist
+
+- [x] 9:16 / 4:5 / 1:1 / 16:9 package
+- [x] Safe-zone padding for Meta chrome
+- [x] Studio safe-zone overlay (`showSafeZones`)
+- [x] H.264 MP4 @ 30fps, 15s
+- [x] Batch manifest
+- [x] ElevenLabs VO (cached pre-render)
+- [ ] Burned-in captions track (sound-off polish)
+- [ ] Primary text / headline packs for Ads Manager
+- [ ] Direct publish via Meta Marketing API (later)
 
 ## Notes
 
-- Format is **YouTube / landscape ads** (1920×1080). For Stories/Reels, add a second composition size later.
 - URLs currently point at the **staged** Netlify site.
 - Remotion is free for teams of up to 3 people; company use may need a [license](https://www.remotion.pro/license).
+- Publishing to IG/FB accounts is intentionally out of this pass — finish creative QA first, then wire a publish adapter against `manifest.json`.
