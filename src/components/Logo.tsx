@@ -24,6 +24,8 @@ export const Logo: React.FC<LogoProps> = ({
         width: "auto",
         objectFit: "contain",
         display: "block",
+        // Bicolor wordmark has navy lettering — knock it out to mono white on the navy hero
+        filter: variant === "wordmark" ? "brightness(0) invert(1)" : undefined,
       }}
     />
   );
