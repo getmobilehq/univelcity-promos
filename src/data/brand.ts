@@ -10,8 +10,8 @@
 export const brand = {
   name: "Univelcity",
   formula: "A = V / T",
-  siteUrl: "univelcity.netlify.app",
-  siteLabel: "univelcity.netlify.app",
+  siteUrl: "univelcity.com",
+  siteLabel: "univelcity.com",
   /** Primary CTA copy (sentence case — design system) */
   defaultCta: "Start your application",
   colors: {

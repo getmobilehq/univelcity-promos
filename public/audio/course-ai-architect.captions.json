@@ -1,0 +1,105 @@
+{
+  "id": "ai-architect",
+  "file": "course-ai-architect.mp3",
+  "hash": "297cb52f67f9deb3",
+  "provider": "whisper",
+  "durationMs": 9427,
+  "words": [
+    {
+      "text": "AI",
+      "startMs": 0,
+      "endMs": 180
+    },
+    {
+      "text": "Architect.",
+      "startMs": 180,
+      "endMs": 840
+    },
+    {
+      "text": "Design",
+      "startMs": 1980,
+      "endMs": 2100
+    },
+    {
+      "text": "production-grade",
+      "startMs": 1980,
+      "endMs": 2760
+    },
+    {
+      "text": "AI",
+      "startMs": 2760,
+      "endMs": 3140
+    },
+    {
+      "text": "systems",
+      "startMs": 3140,
+      "endMs": 3640
+    },
+    {
+      "text": "and",
+      "startMs": 3640,
+      "endMs": 4080
+    },
+    {
+      "text": "make",
+      "startMs": 4080,
+      "endMs": 4260
+    },
+    {
+      "text": "the",
+      "startMs": 4260,
+      "endMs": 4460
+    },
+    {
+      "text": "calls",
+      "startMs": 4460,
+      "endMs": 4740
+    },
+    {
+      "text": "that",
+      "startMs": 4740,
+      "endMs": 5020
+    },
+    {
+      "text": "keep",
+      "startMs": 5020,
+      "endMs": 5240
+    },
+    {
+      "text": "them",
+      "startMs": 5240,
+      "endMs": 5460
+    },
+    {
+      "text": "reliable.",
+      "startMs": 5460,
+      "endMs": 6000
+    },
+    {
+      "text": "Start",
+      "startMs": 6900,
+      "endMs": 6960
+    },
+    {
+      "text": "your",
+      "startMs": 6960,
+      "endMs": 7200
+    },
+    {
+      "text": "application",
+      "startMs": 7200,
+      "endMs": 7560
+    },
+    {
+      "text": "at",
+      "startMs": 7560,
+      "endMs": 8240
+    },
+    {
+      "text": "Univelcity.",
+      "startMs": 8240,
+      "endMs": 8940
+    }
+  ],
+  "generatedAt": "2026-09-16T16:01:32.596Z"
+}

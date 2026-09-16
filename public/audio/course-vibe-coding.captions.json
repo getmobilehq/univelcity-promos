@@ -1,0 +1,100 @@
+{
+  "id": "vibe-coding",
+  "file": "course-vibe-coding.mp3",
+  "hash": "cd22f3822353335d",
+  "provider": "whisper",
+  "durationMs": 9102,
+  "words": [
+    {
+      "text": "Vibe",
+      "startMs": 0,
+      "endMs": 340
+    },
+    {
+      "text": "Coding.",
+      "startMs": 340,
+      "endMs": 660
+    },
+    {
+      "text": "Build",
+      "startMs": 1540,
+      "endMs": 1660
+    },
+    {
+      "text": "and",
+      "startMs": 1540,
+      "endMs": 1720
+    },
+    {
+      "text": "ship",
+      "startMs": 1720,
+      "endMs": 1980
+    },
+    {
+      "text": "real",
+      "startMs": 1980,
+      "endMs": 2280
+    },
+    {
+      "text": "apps",
+      "startMs": 2280,
+      "endMs": 2740
+    },
+    {
+      "text": "with",
+      "startMs": 2740,
+      "endMs": 3020
+    },
+    {
+      "text": "AI —",
+      "startMs": 3020,
+      "endMs": 3260
+    },
+    {
+      "text": "no",
+      "startMs": 3820,
+      "endMs": 4140
+    },
+    {
+      "text": "engineering",
+      "startMs": 4140,
+      "endMs": 4640
+    },
+    {
+      "text": "background",
+      "startMs": 4640,
+      "endMs": 5020
+    },
+    {
+      "text": "needed.",
+      "startMs": 5020,
+      "endMs": 5520
+    },
+    {
+      "text": "Start",
+      "startMs": 6280,
+      "endMs": 6480
+    },
+    {
+      "text": "your",
+      "startMs": 6480,
+      "endMs": 6720
+    },
+    {
+      "text": "application",
+      "startMs": 6720,
+      "endMs": 7140
+    },
+    {
+      "text": "at",
+      "startMs": 7140,
+      "endMs": 7800
+    },
+    {
+      "text": "Univelcity.",
+      "startMs": 7800,
+      "endMs": 8520
+    }
+  ],
+  "generatedAt": "2026-09-16T16:01:54.249Z"
+}

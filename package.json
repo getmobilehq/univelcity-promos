@@ -35,8 +35,10 @@
     "render:brand": "remotion render BrandPromo-landscape out/meta/landscape/brand-promo.mp4",
     "render:brand:reel": "remotion render BrandPromo-reel out/meta/reel/brand-promo.mp4",
     "render:course": "remotion render",
-    "audio:generate": "node scripts/generate-audio.mjs",
-    "audio:force": "node scripts/generate-audio.mjs --force"
+    "audio:generate": "node scripts/generate-audio.mjs && node scripts/generate-captions.mjs",
+    "audio:force": "node scripts/generate-audio.mjs --force && node scripts/generate-captions.mjs --force",
+    "captions:generate": "node scripts/generate-captions.mjs",
+    "captions:force": "node scripts/generate-captions.mjs --force"
   },
   "sideEffects": [
     "*.css"

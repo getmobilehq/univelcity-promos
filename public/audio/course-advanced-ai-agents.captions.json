@@ -1,0 +1,105 @@
+{
+  "id": "advanced-ai-agents",
+  "file": "course-advanced-ai-agents.mp3",
+  "hash": "fc7aa31b831fcbbd",
+  "provider": "whisper",
+  "durationMs": 10170,
+  "words": [
+    {
+      "text": "Advanced",
+      "startMs": 0,
+      "endMs": 440
+    },
+    {
+      "text": "AI",
+      "startMs": 440,
+      "endMs": 800
+    },
+    {
+      "text": "Agents.",
+      "startMs": 800,
+      "endMs": 1380
+    },
+    {
+      "text": "Orchestrate",
+      "startMs": 1960,
+      "endMs": 2400
+    },
+    {
+      "text": "multi-agent",
+      "startMs": 2400,
+      "endMs": 3040
+    },
+    {
+      "text": "systems",
+      "startMs": 3040,
+      "endMs": 3540
+    },
+    {
+      "text": "that",
+      "startMs": 3540,
+      "endMs": 3820
+    },
+    {
+      "text": "reason,",
+      "startMs": 3820,
+      "endMs": 4020
+    },
+    {
+      "text": "use",
+      "startMs": 4640,
+      "endMs": 4820
+    },
+    {
+      "text": "tools,",
+      "startMs": 4820,
+      "endMs": 5180
+    },
+    {
+      "text": "and",
+      "startMs": 5680,
+      "endMs": 5860
+    },
+    {
+      "text": "automate",
+      "startMs": 5860,
+      "endMs": 6140
+    },
+    {
+      "text": "real",
+      "startMs": 6140,
+      "endMs": 6500
+    },
+    {
+      "text": "work.",
+      "startMs": 6500,
+      "endMs": 6980
+    },
+    {
+      "text": "Start",
+      "startMs": 7480,
+      "endMs": 7660
+    },
+    {
+      "text": "your",
+      "startMs": 7660,
+      "endMs": 7880
+    },
+    {
+      "text": "application",
+      "startMs": 7880,
+      "endMs": 8240
+    },
+    {
+      "text": "at",
+      "startMs": 8240,
+      "endMs": 8980
+    },
+    {
+      "text": "Univelcity.",
+      "startMs": 8980,
+      "endMs": 9640
+    }
+  ],
+  "generatedAt": "2026-09-16T16:01:32.580Z"
+}

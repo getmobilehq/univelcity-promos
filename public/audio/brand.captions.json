@@ -1,0 +1,115 @@
+{
+  "id": "brand",
+  "file": "brand.mp3",
+  "hash": "86111c90e2b62a44",
+  "provider": "whisper",
+  "durationMs": 11424,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 0,
+      "endMs": 140
+    },
+    {
+      "text": "world",
+      "startMs": 140,
+      "endMs": 400
+    },
+    {
+      "text": "is",
+      "startMs": 400,
+      "endMs": 720
+    },
+    {
+      "text": "changing.",
+      "startMs": 720,
+      "endMs": 1160
+    },
+    {
+      "text": "Your",
+      "startMs": 1860,
+      "endMs": 1900
+    },
+    {
+      "text": "skills",
+      "startMs": 1900,
+      "endMs": 2400
+    },
+    {
+      "text": "should",
+      "startMs": 2400,
+      "endMs": 2840
+    },
+    {
+      "text": "change",
+      "startMs": 2840,
+      "endMs": 3160
+    },
+    {
+      "text": "too.",
+      "startMs": 3160,
+      "endMs": 3600
+    },
+    {
+      "text": "Learn",
+      "startMs": 4360,
+      "endMs": 4460
+    },
+    {
+      "text": "to",
+      "startMs": 4460,
+      "endMs": 4700
+    },
+    {
+      "text": "build",
+      "startMs": 4700,
+      "endMs": 4940
+    },
+    {
+      "text": "with",
+      "startMs": 4940,
+      "endMs": 5160
+    },
+    {
+      "text": "AI —",
+      "startMs": 5160,
+      "endMs": 5460
+    },
+    {
+      "text": "live,",
+      "startMs": 6440,
+      "endMs": 6580
+    },
+    {
+      "text": "hands-on —",
+      "startMs": 6740,
+      "endMs": 7380
+    },
+    {
+      "text": "at",
+      "startMs": 7740,
+      "endMs": 7840
+    },
+    {
+      "text": "Univelcity.",
+      "startMs": 7840,
+      "endMs": 8480
+    },
+    {
+      "text": "Browse",
+      "startMs": 9760,
+      "endMs": 9880
+    },
+    {
+      "text": "courses",
+      "startMs": 9760,
+      "endMs": 10280
+    },
+    {
+      "text": "today.",
+      "startMs": 10280,
+      "endMs": 10820
+    }
+  ],
+  "generatedAt": "2026-09-16T16:01:48.582Z"
+}

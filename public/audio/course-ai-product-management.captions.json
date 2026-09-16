@@ -1,0 +1,105 @@
+{
+  "id": "ai-product-management",
+  "file": "course-ai-product-management.mp3",
+  "hash": "3a7d31120cb40255",
+  "provider": "whisper",
+  "durationMs": 8684,
+  "words": [
+    {
+      "text": "AI",
+      "startMs": 0,
+      "endMs": 160
+    },
+    {
+      "text": "Product",
+      "startMs": 160,
+      "endMs": 640
+    },
+    {
+      "text": "Management.",
+      "startMs": 640,
+      "endMs": 1000
+    },
+    {
+      "text": "Bridge",
+      "startMs": 1800,
+      "endMs": 1920
+    },
+    {
+      "text": "product",
+      "startMs": 1800,
+      "endMs": 2220
+    },
+    {
+      "text": "and",
+      "startMs": 2220,
+      "endMs": 2600
+    },
+    {
+      "text": "AI",
+      "startMs": 2600,
+      "endMs": 2920
+    },
+    {
+      "text": "to",
+      "startMs": 2920,
+      "endMs": 3340
+    },
+    {
+      "text": "ship",
+      "startMs": 3340,
+      "endMs": 3500
+    },
+    {
+      "text": "products",
+      "startMs": 3500,
+      "endMs": 3860
+    },
+    {
+      "text": "that",
+      "startMs": 3860,
+      "endMs": 4160
+    },
+    {
+      "text": "create",
+      "startMs": 4160,
+      "endMs": 4420
+    },
+    {
+      "text": "real",
+      "startMs": 4420,
+      "endMs": 4760
+    },
+    {
+      "text": "value.",
+      "startMs": 4760,
+      "endMs": 5300
+    },
+    {
+      "text": "Start",
+      "startMs": 6260,
+      "endMs": 6380
+    },
+    {
+      "text": "your",
+      "startMs": 6260,
+      "endMs": 6500
+    },
+    {
+      "text": "application",
+      "startMs": 6500,
+      "endMs": 6820
+    },
+    {
+      "text": "at",
+      "startMs": 6820,
+      "endMs": 7460
+    },
+    {
+      "text": "Univelcity.",
+      "startMs": 7460,
+      "endMs": 8160
+    }
+  ],
+  "generatedAt": "2026-09-16T16:01:32.640Z"
+}

@@ -37,6 +37,8 @@ export type FormatLayout = {
   ctaPad: string;
   urlSize: number;
   pillSize: number;
+  captionSize: number;
+  captionPad: string;
   topGap: number;
   sectionGap: number;
   maxCopyWidth: number | string;
@@ -95,6 +97,8 @@ export function useFormat(): FormatLayout {
     ctaPad: type.ctaPad,
     urlSize: type.urlSize,
     pillSize: type.pillSize,
+    captionSize: type.captionSize,
+    captionPad: type.captionPad,
     topGap: type.topGap,
     sectionGap: type.sectionGap,
     maxCopyWidth: type.maxCopyWidth,
@@ -117,6 +121,8 @@ function typeScale(formatId: FormatId) {
         ctaPad: "16px 24px",
         urlSize: 20,
         pillSize: 14,
+        captionSize: 26,
+        captionPad: "12px 18px",
         topGap: 12,
         sectionGap: 16,
         maxCopyWidth: "100%" as const,
@@ -135,6 +141,8 @@ function typeScale(formatId: FormatId) {
         ctaPad: "18px 26px",
         urlSize: 22,
         pillSize: 15,
+        captionSize: 28,
+        captionPad: "12px 20px",
         topGap: 14,
         sectionGap: 18,
         maxCopyWidth: "100%" as const,
@@ -153,6 +161,8 @@ function typeScale(formatId: FormatId) {
         ctaPad: "14px 22px",
         urlSize: 18,
         pillSize: 13,
+        captionSize: 24,
+        captionPad: "10px 16px",
         topGap: 12,
         sectionGap: 12,
         maxCopyWidth: "100%" as const,
@@ -172,6 +182,8 @@ function typeScale(formatId: FormatId) {
         ctaPad: "20px 34px",
         urlSize: 24,
         pillSize: 18,
+        captionSize: 30,
+        captionPad: "12px 22px",
         topGap: 20,
         sectionGap: 20,
         maxCopyWidth: 960,

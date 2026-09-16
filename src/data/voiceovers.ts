@@ -32,3 +32,11 @@ export function brandAudioFile(): string {
 export function courseAudioFile(courseId: string): string {
   return `audio/course-${courseId}.mp3`;
 }
+
+export function brandCaptionsFile(): string {
+  return "audio/brand.captions.json";
+}
+
+export function courseCaptionsFile(courseId: string): string {
+  return `audio/course-${courseId}.captions.json`;
+}

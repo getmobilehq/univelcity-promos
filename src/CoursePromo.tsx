@@ -9,10 +9,11 @@ import {
 import { Background } from "./components/Background";
 import { FadeIn } from "./components/FadeIn";
 import { Logo } from "./components/Logo";
+import { BurnedCaptions } from "./components/BurnedCaptions";
 import { SafeZoneOverlay } from "./components/SafeZoneOverlay";
 import { Voiceover } from "./components/Voiceover";
 import { brand, type Course } from "./data/brand";
-import { courseAudioFile } from "./data/voiceovers";
+import { courseAudioFile, courseCaptionsFile } from "./data/voiceovers";
 import { useFormat } from "./layout";
 import "./fonts";
 
@@ -21,12 +22,15 @@ export type CoursePromoProps = {
   showSafeZones?: boolean;
   /** Include ElevenLabs VO (requires public/audio/course-<id>.mp3). Default true. */
   withVoiceover?: boolean;
+  /** Burned-in captions for sound-off. Default true. */
+  withCaptions?: boolean;
 };
 
 export const CoursePromo: React.FC<CoursePromoProps> = ({
   course,
   showSafeZones = false,
   withVoiceover = true,
+  withCaptions = true,
 }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -73,30 +77,28 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({
             gap: f.stackFooter ? f.sectionGap : 0,
           }}
         >
-          <FadeIn delay={0}>
-            <div
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: f.topGap,
+              flexWrap: "wrap",
+            }}
+          >
+            <Logo height={f.logoHeight} />
+            <span
               style={{
-                display: "flex",
-                alignItems: "center",
-                gap: f.topGap,
-                flexWrap: "wrap",
+                fontFamily: brand.fonts.mono,
+                fontSize: f.formulaSize,
+                fontWeight: 600,
+                letterSpacing: "0.4em",
+                textTransform: "uppercase",
+                color: brand.colors.green,
               }}
             >
-              <Logo height={f.logoHeight} />
-              <span
-                style={{
-                  fontFamily: brand.fonts.mono,
-                  fontSize: f.formulaSize,
-                  fontWeight: 600,
-                  letterSpacing: "0.4em",
-                  textTransform: "uppercase",
-                  color: brand.colors.green,
-                }}
-              >
-                {brand.formula}
-              </span>
-            </div>
-          </FadeIn>
+              {brand.formula}
+            </span>
+          </div>
 
           <FadeIn delay={4}>
             <div
@@ -171,61 +173,75 @@ export const CoursePromo: React.FC<CoursePromoProps> = ({
         <div
           style={{
             display: "flex",
-            flexDirection: f.stackFooter ? "column" : "row",
-            justifyContent: "space-between",
-            alignItems: f.stackFooter ? "stretch" : "flex-end",
-            gap: f.stackFooter ? f.sectionGap + 4 : 24,
+            flexDirection: "column",
+            alignItems: f.stackFooter ? "stretch" : "flex-start",
+            width: "100%",
           }}
         >
-          <FadeIn delay={250} y={20}>
-            <div
-              style={{
-                transform: `scale(${ctaScale})`,
-                transformOrigin: f.stackFooter ? "center bottom" : "left bottom",
-                background: brand.colors.ctaBg,
-                color: brand.colors.ctaText,
-                padding: f.ctaPad,
-                borderRadius: brand.radii.md,
-                fontSize: f.ctaSize,
-                fontWeight: 600,
-                letterSpacing: "-0.01em",
-                boxShadow: "0 12px 32px rgba(96, 194, 106, 0.28)",
-                textAlign: f.stackFooter ? "center" : "left",
-                width: f.stackFooter ? "100%" : "auto",
-                boxSizing: "border-box",
-              }}
-            >
-              {course.cta}
-            </div>
-          </FadeIn>
+          <BurnedCaptions
+            file={courseCaptionsFile(course.id)}
+            enabled={withCaptions}
+          />
+          <div
+            style={{
+              display: "flex",
+              flexDirection: f.stackFooter ? "column" : "row",
+              justifyContent: "space-between",
+              alignItems: f.stackFooter ? "stretch" : "flex-end",
+              gap: f.stackFooter ? f.sectionGap + 4 : 24,
+              width: "100%",
+            }}
+          >
+            <FadeIn delay={250} y={20}>
+              <div
+                style={{
+                  transform: `scale(${ctaScale})`,
+                  transformOrigin: f.stackFooter ? "center bottom" : "left bottom",
+                  background: brand.colors.ctaBg,
+                  color: brand.colors.ctaText,
+                  padding: f.ctaPad,
+                  borderRadius: brand.radii.md,
+                  fontSize: f.ctaSize,
+                  fontWeight: 600,
+                  letterSpacing: "-0.01em",
+                  boxShadow: "0 12px 32px rgba(96, 194, 106, 0.28)",
+                  textAlign: f.stackFooter ? "center" : "left",
+                  width: f.stackFooter ? "100%" : "auto",
+                  boxSizing: "border-box",
+                }}
+              >
+                {course.cta}
+              </div>
+            </FadeIn>
 
-          <FadeIn delay={265}>
-            <div style={{ textAlign: f.stackFooter ? "center" : "right" }}>
-              <div
-                style={{
-                  fontSize: f.eyebrowSize,
-                  fontWeight: 600,
-                  letterSpacing: "0.12em",
-                  textTransform: "uppercase",
-                  color: brand.colors.textSoft,
-                  marginBottom: 8,
-                }}
-              >
-                Learn more
+            <FadeIn delay={265}>
+              <div style={{ textAlign: f.stackFooter ? "center" : "right" }}>
+                <div
+                  style={{
+                    fontSize: f.eyebrowSize,
+                    fontWeight: 600,
+                    letterSpacing: "0.12em",
+                    textTransform: "uppercase",
+                    color: brand.colors.textSoft,
+                    marginBottom: 8,
+                  }}
+                >
+                  Learn more
+                </div>
+                <div
+                  style={{
+                    fontSize: f.urlSize,
+                    fontWeight: 600,
+                    color: brand.colors.green,
+                    opacity: interpolate(endHold, [0, 1], [0.85, 1]),
+                    wordBreak: "break-all",
+                  }}
+                >
+                  {course.url}
+                </div>
               </div>
-              <div
-                style={{
-                  fontSize: f.urlSize,
-                  fontWeight: 600,
-                  color: brand.colors.green,
-                  opacity: interpolate(endHold, [0, 1], [0.85, 1]),
-                  wordBreak: "break-all",
-                }}
-              >
-                {course.url}
-              </div>
-            </div>
-          </FadeIn>
+            </FadeIn>
+          </div>
         </div>
       </AbsoluteFill>
 

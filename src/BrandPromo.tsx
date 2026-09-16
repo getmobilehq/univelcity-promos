@@ -9,10 +9,11 @@ import {
 import { Background } from "./components/Background";
 import { FadeIn } from "./components/FadeIn";
 import { Logo } from "./components/Logo";
+import { BurnedCaptions } from "./components/BurnedCaptions";
 import { SafeZoneOverlay } from "./components/SafeZoneOverlay";
 import { Voiceover } from "./components/Voiceover";
 import { brand } from "./data/brand";
-import { brandAudioFile } from "./data/voiceovers";
+import { brandAudioFile, brandCaptionsFile } from "./data/voiceovers";
 import { useFormat } from "./layout";
 import "./fonts";
 
@@ -26,11 +27,14 @@ export type BrandPromoProps = {
   showSafeZones?: boolean;
   /** Include ElevenLabs VO (requires public/audio/brand.mp3). Default true. */
   withVoiceover?: boolean;
+  /** Burned-in captions for sound-off. Default true. */
+  withCaptions?: boolean;
 };
 
 export const BrandPromo: React.FC<BrandPromoProps> = ({
   showSafeZones = false,
   withVoiceover = true,
+  withCaptions = true,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -57,30 +61,28 @@ export const BrandPromo: React.FC<BrandPromoProps> = ({
           boxSizing: "border-box",
         }}
       >
-        <FadeIn delay={0}>
-          <div
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: f.topGap,
+            flexWrap: "wrap",
+          }}
+        >
+          <Logo height={f.logoHeight} />
+          <span
             style={{
-              display: "flex",
-              alignItems: "center",
-              gap: f.topGap,
-              flexWrap: "wrap",
+              fontFamily: brand.fonts.mono,
+              fontSize: f.formulaSize,
+              fontWeight: 600,
+              letterSpacing: "0.4em",
+              textTransform: "uppercase",
+              color: brand.colors.green,
             }}
           >
-            <Logo height={f.logoHeight} />
-            <span
-              style={{
-                fontFamily: brand.fonts.mono,
-                fontSize: f.formulaSize,
-                fontWeight: 600,
-                letterSpacing: "0.4em",
-                textTransform: "uppercase",
-                color: brand.colors.green,
-              }}
-            >
-              {brand.formula}
-            </span>
-          </div>
-        </FadeIn>
+            {brand.formula}
+          </span>
+        </div>
 
         <div style={{ maxWidth: f.maxCopyWidth }}>
           <FadeIn delay={8}>
@@ -138,42 +140,53 @@ export const BrandPromo: React.FC<BrandPromoProps> = ({
         <div
           style={{
             display: "flex",
-            flexDirection: f.stackFooter ? "column" : "row",
-            justifyContent: "space-between",
-            alignItems: f.stackFooter ? "stretch" : "center",
-            gap: f.stackFooter ? f.sectionGap : 0,
+            flexDirection: "column",
+            alignItems: f.stackFooter ? "stretch" : "flex-start",
+            width: "100%",
           }}
         >
-          <FadeIn delay={200}>
-            <div
-              style={{
-                background: brand.colors.ctaBg,
-                color: brand.colors.ctaText,
-                padding: f.ctaPad,
-                borderRadius: brand.radii.md,
-                fontSize: f.ctaSize,
-                fontWeight: 600,
-                boxShadow: "0 12px 32px rgba(96, 194, 106, 0.28)",
-                textAlign: f.stackFooter ? "center" : "left",
-                width: f.stackFooter ? "100%" : "auto",
-                boxSizing: "border-box",
-              }}
-            >
-              Browse courses
-            </div>
-          </FadeIn>
-          <FadeIn delay={220}>
-            <div
-              style={{
-                fontSize: f.ctaSize,
-                fontWeight: 600,
-                color: brand.colors.green,
-                textAlign: f.stackFooter ? "center" : "right",
-              }}
-            >
-              {brand.siteLabel}
-            </div>
-          </FadeIn>
+          <BurnedCaptions file={brandCaptionsFile()} enabled={withCaptions} />
+          <div
+            style={{
+              display: "flex",
+              flexDirection: f.stackFooter ? "column" : "row",
+              justifyContent: "space-between",
+              alignItems: f.stackFooter ? "stretch" : "center",
+              gap: f.stackFooter ? f.sectionGap : 0,
+              width: "100%",
+            }}
+          >
+            <FadeIn delay={200}>
+              <div
+                style={{
+                  background: brand.colors.ctaBg,
+                  color: brand.colors.ctaText,
+                  padding: f.ctaPad,
+                  borderRadius: brand.radii.md,
+                  fontSize: f.ctaSize,
+                  fontWeight: 600,
+                  boxShadow: "0 12px 32px rgba(96, 194, 106, 0.28)",
+                  textAlign: f.stackFooter ? "center" : "left",
+                  width: f.stackFooter ? "100%" : "auto",
+                  boxSizing: "border-box",
+                }}
+              >
+                Browse courses
+              </div>
+            </FadeIn>
+            <FadeIn delay={220}>
+              <div
+                style={{
+                  fontSize: f.ctaSize,
+                  fontWeight: 600,
+                  color: brand.colors.green,
+                  textAlign: f.stackFooter ? "center" : "right",
+                }}
+              >
+                {brand.siteLabel}
+              </div>
+            </FadeIn>
+          </div>
         </div>
       </AbsoluteFill>
 

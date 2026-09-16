@@ -1,0 +1,100 @@
+{
+  "id": "ai-evals",
+  "file": "course-ai-evals.mp3",
+  "hash": "60b781d8d5c9a80d",
+  "provider": "whisper",
+  "durationMs": 9567,
+  "words": [
+    {
+      "text": "AI",
+      "startMs": 0,
+      "endMs": 200
+    },
+    {
+      "text": "Evals.",
+      "startMs": 200,
+      "endMs": 1000
+    },
+    {
+      "text": "Design",
+      "startMs": 1940,
+      "endMs": 2520
+    },
+    {
+      "text": "the",
+      "startMs": 2520,
+      "endMs": 2820
+    },
+    {
+      "text": "evaluation",
+      "startMs": 2820,
+      "endMs": 3200
+    },
+    {
+      "text": "pipelines",
+      "startMs": 3200,
+      "endMs": 3800
+    },
+    {
+      "text": "that",
+      "startMs": 3800,
+      "endMs": 4240
+    },
+    {
+      "text": "make",
+      "startMs": 4240,
+      "endMs": 4420
+    },
+    {
+      "text": "AI",
+      "startMs": 4420,
+      "endMs": 4720
+    },
+    {
+      "text": "reliable",
+      "startMs": 4720,
+      "endMs": 5240
+    },
+    {
+      "text": "enough",
+      "startMs": 5240,
+      "endMs": 5740
+    },
+    {
+      "text": "to",
+      "startMs": 5740,
+      "endMs": 5940
+    },
+    {
+      "text": "ship.",
+      "startMs": 5940,
+      "endMs": 6140
+    },
+    {
+      "text": "Start",
+      "startMs": 7020,
+      "endMs": 7080
+    },
+    {
+      "text": "your",
+      "startMs": 7080,
+      "endMs": 7320
+    },
+    {
+      "text": "application",
+      "startMs": 7320,
+      "endMs": 7720
+    },
+    {
+      "text": "at",
+      "startMs": 7720,
+      "endMs": 8360
+    },
+    {
+      "text": "Univelcity.",
+      "startMs": 8360,
+      "endMs": 9100
+    }
+  ],
+  "generatedAt": "2026-09-16T16:01:32.625Z"
+}

@@ -2,7 +2,7 @@
 
 [Remotion](https://www.remotion.dev) project that batch-renders **15s Meta-ready ads** for Univelcity from a JSON course list.
 
-Site: [univelcity.netlify.app](https://univelcity.netlify.app)
+Site: [univelcity.com](https://univelcity.com)
 
 ## Formats (full Meta package)
 
@@ -73,7 +73,7 @@ out/meta/
 
 Brand colors and type follow **Univelcity Design System v2026.1**: navy `#002859`, green `#60C26A`, Bricolage Grotesque + Inter + JetBrains Mono, formula `A = V / T`. Logos live in `public/`.
 
-When the custom domain goes live, update `siteUrl` / `siteLabel` in `brand.ts` and each course `url` in `courses.json`.
+On-screen URLs use the live custom domain (`univelcity.com`). The Netlify subdomain still works as a fallback.
 
 ## Voiceover (ElevenLabs — Path A)
 
@@ -97,7 +97,20 @@ Optional env: `ELEVENLABS_VOICE_ID` (default Rachel), `ELEVENLABS_MODEL_ID`.
 
 In Studio, set `withVoiceover: false` to preview silent; `showSafeZones: true` for chrome QA.
 
-**Order:** `audio:generate` → `render:meta`.
+Captions are generated from the same VO files (ElevenLabs forced alignment, or local Whisper if the API is unavailable) and burned into the picture. Toggle `withCaptions` in Studio.
+
+```bash
+npm run captions:generate           # skip unchanged (audio hash)
+npm run captions:force              # regenerate all
+```
+
+| File | Purpose |
+|------|---------|
+| `public/audio/*.captions.json` | Word-level timestamps |
+| `src/captions.ts` | Page grouping / active-word helper |
+| `src/components/BurnedCaptions.tsx` | On-screen overlay (safe-zone footer) |
+
+**Order:** `audio:generate` → `captions:generate` → `render:meta`. (`audio:generate` already chains captions.)
 
 ## Ad-ready checklist
 
@@ -107,12 +120,13 @@ In Studio, set `withVoiceover: false` to preview silent; `showSafeZones: true` f
 - [x] H.264 MP4 @ 30fps, 15s
 - [x] Batch manifest
 - [x] ElevenLabs VO (cached pre-render)
-- [ ] Burned-in captions track (sound-off polish)
+- [x] Burned-in captions track (sound-off polish)
+- [x] Live `univelcity.com` URLs on-screen
 - [ ] Primary text / headline packs for Ads Manager
 - [ ] Direct publish via Meta Marketing API (later)
 
 ## Notes
 
-- URLs currently point at the **staged** Netlify site.
+- On-screen URLs point at **univelcity.com** (custom domain is live).
 - Remotion is free for teams of up to 3 people; company use may need a [license](https://www.remotion.pro/license).
 - Publishing to IG/FB accounts is intentionally out of this pass — finish creative QA first, then wire a publish adapter against `manifest.json`.
