@@ -58,7 +58,7 @@ out/meta/
   manifest.json
 ```
 
-`manifest.json` lists every asset with size, placements, duration, codec, and a short content hash — ready for a future Ads Manager / publish adapter.
+`manifest.json` lists every asset with size, placements, duration, codec, and a short content hash. Copy packs + the publish adapter consume it.
 
 ## Edit content
 
@@ -70,6 +70,7 @@ out/meta/
 | `src/CoursePromo.tsx` | Course ad layout / motion |
 | `src/BrandPromo.tsx` | Brand hero layout / motion |
 | `Univelcity Design System/` | Canonical brand kit (colors, type, logos) |
+| `src/data/ad-copy.json` | Ads Manager primary text / headline / description packs |
 
 Brand colors and type follow **Univelcity Design System v2026.1**: navy `#002859`, green `#60C26A`, Bricolage Grotesque + Inter + JetBrains Mono, formula `A = V / T`. Logos live in `public/`.
 
@@ -99,6 +100,8 @@ In Studio, set `withVoiceover: false` to preview silent; `showSafeZones: true` f
 
 Captions are generated from the same VO files (ElevenLabs forced alignment, or local Whisper if the API is unavailable) and burned into the picture. Toggle `withCaptions` in Studio.
 
+ElevenLabs alignment is currently blocked on a failed subscription payment — captions in repo are Whisper-timed. Re-run `npm run captions:force` after the invoice is paid.
+
 ```bash
 npm run captions:generate           # skip unchanged (audio hash)
 npm run captions:force              # regenerate all
@@ -110,7 +113,23 @@ npm run captions:force              # regenerate all
 | `src/captions.ts` | Page grouping / active-word helper |
 | `src/components/BurnedCaptions.tsx` | On-screen overlay (safe-zone footer) |
 
-**Order:** `audio:generate` → `captions:generate` → `render:meta`. (`audio:generate` already chains captions.)
+**Order:** `audio:generate` → `captions:generate` → `render:meta` → `ads:export`. (`audio:generate` already chains captions.)
+
+## Ads Manager copy + publish
+
+Five primary texts, five headlines, two descriptions per creative. Headlines stay ≤27 characters (Meta’s recommended length). Voice follows the design system: sentence case, no “bootcamp”, no hype words.
+
+```bash
+npm run ads:export              # out/meta/ads-manager/{pack.json,copy.csv,creatives.json,COPY.md}
+npm run ads:publish             # dry-run (default) — prints payloads, no API calls
+npm run ads:publish -- --live --upload
+npm run ads:publish -- --live --upload --creatives
+npm run ads:publish -- --live --creatives --ads   # PAUSED ads on META_ADSET_ID
+```
+
+`--live` uploads to an existing ad account. It **never** creates a campaign or sets a budget. `--ads` only attaches PAUSED ads to an ad set you already created in Ads Manager.
+
+Env (`.env`): `META_ACCESS_TOKEN`, `META_AD_ACCOUNT_ID`, `META_PAGE_ID`, optional `META_INSTAGRAM_USER_ID`, `META_ADSET_ID`.
 
 ## Ad-ready checklist
 
@@ -122,11 +141,11 @@ npm run captions:force              # regenerate all
 - [x] ElevenLabs VO (cached pre-render)
 - [x] Burned-in captions track (sound-off polish)
 - [x] Live `univelcity.com` URLs on-screen
-- [ ] Primary text / headline packs for Ads Manager
-- [ ] Direct publish via Meta Marketing API (later)
+- [x] Primary text / headline packs for Ads Manager
+- [x] Meta Marketing API publish adapter (dry-run default; live uploads PAUSED)
 
 ## Notes
 
 - On-screen URLs point at **univelcity.com** (custom domain is live).
 - Remotion is free for teams of up to 3 people; company use may need a [license](https://www.remotion.pro/license).
-- Publishing to IG/FB accounts is intentionally out of this pass — finish creative QA first, then wire a publish adapter against `manifest.json`.
+- Publishing to IG/FB: `npm run ads:publish -- --live --upload --creatives`. Requires a Meta token and page. Ads are created **PAUSED** and only if you pass `--ads` with `META_ADSET_ID`.

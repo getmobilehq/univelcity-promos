@@ -38,7 +38,9 @@
     "audio:generate": "node scripts/generate-audio.mjs && node scripts/generate-captions.mjs",
     "audio:force": "node scripts/generate-audio.mjs --force && node scripts/generate-captions.mjs --force",
     "captions:generate": "node scripts/generate-captions.mjs",
-    "captions:force": "node scripts/generate-captions.mjs --force"
+    "captions:force": "node scripts/generate-captions.mjs --force",
+    "ads:export": "node scripts/export-ads-manager.mjs",
+    "ads:publish": "node scripts/publish-meta.mjs"
   },
   "sideEffects": [
     "*.css"

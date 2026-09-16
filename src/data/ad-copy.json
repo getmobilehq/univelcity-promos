@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "platform": "meta",
+  "limits": {
+    "headlineRecommended": 27,
+    "headlineMax": 40,
+    "bodyRecommended": 125,
+    "bodyMax": 500,
+    "descriptionRecommended": 27,
+    "descriptionMax": 30
+  },
+  "utm": "utm_source=meta&utm_medium=paid&utm_campaign=univelcity_{{creative}}&utm_content={{format}}",
+  "displayLink": "univelcity.com",
+  "creatives": {
+    "brand": {
+      "name": "Brand promo",
+      "destination": "https://univelcity.com/courses",
+      "cta": "LEARN_MORE",
+      "ctaLabel": "Browse courses",
+      "primaryTexts": [
+        "The world is changing. Your skills should change too. Learn to build with AI — live, hands-on — at Univelcity.",
+        "Live, small cohorts. Real projects. Taught by people who ship. Browse courses at Univelcity.",
+        "Your career should change too. Pick a track, build with mentors, leave with proof of work.",
+        "Beginner-friendly training and the mentorship to go from where you are to where the jobs are.",
+        "Learn to build with AI live, online. Proof of work first. The certificate comes with it."
+      ],
+      "headlines": [
+        "Your skills should change",
+        "Learn to build with AI",
+        "Browse courses today",
+        "Live, hands-on AI",
+        "Build with people who ship"
+      ],
+      "descriptions": [
+        "Live AI courses, online",
+        "Taught by people who ship"
+      ]
+    },
+    "vibe-coding": {
+      "name": "Vibe Coding",
+      "destination": "https://univelcity.com/courses/vibe-coding",
+      "cta": "SIGN_UP",
+      "ctaLabel": "Start your application",
+      "primaryTexts": [
+        "Build and ship real apps with AI — no engineering background needed. Live, 4 weeks, online.",
+        "Vibe Coding is for people who want to ship, not sit through theory. Start your application.",
+        "No engineering background needed. Four weeks, live online. You leave with a working app.",
+        "Learn to build with AI by actually building. Small cohort, live instructor, real project.",
+        "New at Univelcity. Four weeks to ship a real app with AI. Start your application today."
+      ],
+      "headlines": [
+        "Vibe Coding",
+        "Ship real apps with AI",
+        "No engineering needed",
+        "Build an app in 4 weeks",
+        "Start your application"
+      ],
+      "descriptions": [
+        "Live · 4 weeks · online",
+        "Start your application"
+      ]
+    },
+    "ai-product-management": {
+      "name": "AI Product Management",
+      "destination": "https://univelcity.com/courses/ai-product-management",
+      "cta": "SIGN_UP",
+      "ctaLabel": "Start your application",
+      "primaryTexts": [
+        "Bridge product and AI to ship products that create real value. Live, 6 weeks, online.",
+        "AI Product Management for people who already ship product and now need to ship with AI.",
+        "Six weeks, live, online. Learn to spec, sequence, and ship AI products that hold up.",
+        "Stop treating AI as a feature dump. Learn to ship products that create real value.",
+        "Intermediate track. Live cohort. Start your application at Univelcity."
+      ],
+      "headlines": [
+        "AI Product Management",
+        "Bridge product and AI",
+        "Ship products that work",
+        "6 weeks, live, online",
+        "Start your application"
+      ],
+      "descriptions": [
+        "Live · 6 weeks · online",
+        "Start your application"
+      ]
+    },
+    "ai-engineering": {
+      "name": "AI Engineering",
+      "destination": "https://univelcity.com/courses/ai-engineering",
+      "cta": "SIGN_UP",
+      "ctaLabel": "Start your application",
+      "primaryTexts": [
+        "Build production applications powered by large language models. Live, 8 weeks, online.",
+        "AI Engineering is applied: APIs, evals, retrieval, and the work that makes an LLM shippable.",
+        "Eight weeks, live, online. Leave with a production app, not a notebook demo.",
+        "You already write software. This is how you put a large language model behind it.",
+        "Intermediate engineering track. Start your application at Univelcity."
+      ],
+      "headlines": [
+        "AI Engineering",
+        "Ship LLM apps, live",
+        "Production, not demos",
+        "8 weeks, live, online",
+        "Start your application"
+      ],
+      "descriptions": [
+        "Live · 8 weeks · online",
+        "Start your application"
+      ]
+    },
+    "advanced-ai-agents": {
+      "name": "Advanced AI Agents",
+      "destination": "https://univelcity.com/courses/advanced-ai-agents",
+      "cta": "SIGN_UP",
+      "ctaLabel": "Start your application",
+      "primaryTexts": [
+        "Orchestrate multi-agent systems that reason, use tools, and automate real work. Live, 8 weeks.",
+        "Advanced AI Agents for engineers who already ship with LLMs and need orchestration.",
+        "Tool use, memory, evals, and the calls that keep a multi-agent system reliable.",
+        "Eight weeks, live, online. Build agents that do real work, not chat demos.",
+        "New at Univelcity. Advanced engineering track. Start your application."
+      ],
+      "headlines": [
+        "Advanced AI Agents",
+        "Orchestrate real work",
+        "Multi-agent systems",
+        "8 weeks, live, online",
+        "Start your application"
+      ],
+      "descriptions": [
+        "Live · 8 weeks · online",
+        "Start your application"
+      ]
+    },
+    "ai-evals": {
+      "name": "AI Evals",
+      "destination": "https://univelcity.com/courses/ai-evals",
+      "cta": "SIGN_UP",
+      "ctaLabel": "Start your application",
+      "primaryTexts": [
+        "Design the evaluation pipelines that make AI reliable enough to ship. Live, 6 weeks, online.",
+        "If you cannot measure it, you cannot ship it. AI Evals is the quality track.",
+        "Six weeks, live, online. Build evals that catch regressions before they ship.",
+        "For people already building with LLMs who need a quality bar, not another prototype.",
+        "Intermediate–advanced. Start your application at Univelcity."
+      ],
+      "headlines": [
+        "AI Evals",
+        "Make AI reliable",
+        "Evals that catch drift",
+        "6 weeks, live, online",
+        "Start your application"
+      ],
+      "descriptions": [
+        "Live · 6 weeks · online",
+        "Start your application"
+      ]
+    },
+    "ai-architect": {
+      "name": "AI Architect",
+      "destination": "https://univelcity.com/courses/ai-architect",
+      "cta": "SIGN_UP",
+      "ctaLabel": "Start your application",
+      "primaryTexts": [
+        "Design production-grade AI systems and make the calls that keep them reliable. Live, 6 weeks.",
+        "AI Architect is for seniors who already ship and now own the system, not the ticket.",
+        "Six weeks, live, online. Architecture, failure modes, and the calls you cannot undo.",
+        "Senior engineering track. Design systems that stay up once the demo is over.",
+        "Own the architecture. Start your application at Univelcity."
+      ],
+      "headlines": [
+        "AI Architect",
+        "Design systems that last",
+        "Senior AI track",
+        "6 weeks, live, online",
+        "Start your application"
+      ],
+      "descriptions": [
+        "Live · 6 weeks · online",
+        "Start your application"
+      ]
+    }
+  }
+}
