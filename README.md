@@ -2,6 +2,8 @@
 
 [Remotion](https://www.remotion.dev) project that batch-renders **15s Meta-ready ads** for Univelcity from a JSON course list.
 
+**Bible:** [BIBLE.md](./BIBLE.md) — what this is, how the pipeline works end to end, what’s shipped, what’s left.
+
 Site: [univelcity.com](https://univelcity.com)
 
 ## Formats (full Meta package)
