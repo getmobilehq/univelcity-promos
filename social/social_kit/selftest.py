@@ -28,7 +28,9 @@ from .lint import check
 
 GOLDEN_SPECS = ["specs/2026-10-19.json", "specs/2026-10-26.json"]
 BASE = SOCIAL / "fixtures" / "golden"
-TOLERANCE = 0.002   # share of pixels allowed to differ by more than 40/255
+# Share of pixels allowed to differ by more than 40/255. Baselines are rendered by CI (ubuntu-latest,
+# Playwright 1.64.0 / Chrome 156), so run there or in a matching Linux image; macOS differs by ~1% through hinting.
+TOLERANCE = 0.002
 
 
 def diff_ratio(a: pathlib.Path, b: pathlib.Path) -> float:

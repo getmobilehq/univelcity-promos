@@ -1,0 +1,37 @@
+name: social selftest
+
+# Regression test for the static social posts kit (social/).
+# Lint, planted-error detection, 24 golden renders and the stress fixture.
+on:
+  pull_request:
+    paths:
+      - "social/**"
+      - ".github/workflows/social-selftest.yml"
+  workflow_dispatch:
+
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: social
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      # Pinned: the golden baselines come from this Chromium build. Bump only with a re-baseline.
+      - run: pip install playwright==1.64.0 pillow
+      - run: playwright install --with-deps chromium
+      - run: npm --prefix . ci
+      - run: python3 -m social_kit.selftest
+      # Renders for comparing against fixtures/golden when the pixel check fails.
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: social-renders
+          path: social/out/*/renders/
+          retention-days: 7
