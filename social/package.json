@@ -1,0 +1,8 @@
+{
+  "name": "univelcity-social-posts",
+  "private": true,
+  "description": "Icon set for the static social posts kit. Install with: npm --prefix social install",
+  "dependencies": {
+    "@phosphor-icons/core": "2.1.1"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "week_start": "2026-10-19",
+  "theme": "Learn how AI [really works.]",
+  "campaign": "2026-10-19-learn-how-ai-works",
+  "week_status": "review",
+  "notes": [
+    "Instagram and Facebook use the same 4:5 artwork. TikTok art doubles as the Reels cover and keeps text clear of the app's caption zone.",
+    "Wednesday leaves out NITDA and the word Nigerian, in line with the no-geography rule. Language names stay.",
+    "A = V / T is left off the still images; the calendar asks for it at the end of the reels."
+  ],
+  "posts": [
+    {
+      "slug": "2026-10-19-vibe-eng", "date": "2026-10-19", "row_status": "planned", "title": "Vibe coding or engineering?",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "compare", "bg": "navy",
+        "headline": "Vibe coding or [engineering?]",
+        "sub": "Know when to use each.",
+        "left": {"icon": "lightning", "title": "Vibe coding", "line": "Gets you started.", "detail": "Idea to working screen, fast."},
+        "right": {"icon": "rocket-launch", "title": "Engineering", "line": "Gets you to launch.", "detail": "Checks, structure, real users."}
+      },
+      "captions": {
+        "instagram": "Vibe coding gets you started. Engineering gets you to launch.\n\nVibe coding is how you test an idea fast: describe it, get a working screen, see if it lands. Engineering is how you make it hold up: structure, checks and real users.\n\nYou need both. The skill is knowing when to switch.\n\nBrowse our AI courses: link in bio.\n\n#VibeCoding #AIEngineering #BuildWithAI #Univelcity",
+        "facebook": "Vibe coding gets you started. Engineering gets you to launch.\n\nVibe coding is how you test an idea fast: describe it, get a working screen, see if it lands. Engineering is how you make it hold up: structure, checks and real users.\n\nYou need both. The skill is knowing when to switch.\n\nBrowse our AI courses: {link}",
+        "x": "Vibe coding gets you started. Engineering gets you to launch.\n\nThe skill is knowing when to switch.\n\n{link}",
+        "tiktok": "Vibe coding or engineering? You need both. Here is when to use each. #vibecoding #aiengineering #learnai #buildwithai"
+      }
+    },
+    {
+      "slug": "2026-10-20-agents101", "date": "2026-10-20", "row_status": "planned", "title": "Agents 101 in four parts",
+      "art": {
+        "archetype": "blocks", "style": "numbered", "bg": "white",
+        "headline": "Agents 101 in [four parts]",
+        "items": [
+          {"icon": "path", "title": "Plan", "note": "Decides the steps"},
+          {"icon": "wrench", "title": "Tools", "note": "Takes the actions"},
+          {"icon": "database", "title": "Memory", "note": "Keeps the context"},
+          {"icon": "shield-check", "title": "Guardrails", "note": "Stays in bounds"}
+        ],
+        "badge": {"icon": "robot", "text": "= an AI agent"}
+      },
+      "captions": {
+        "instagram": "An AI agent is four parts.\n\nPlan: decides the steps.\nTools: takes the actions.\nMemory: keeps the context.\nGuardrails: keeps it in bounds.\n\nMiss one and the agent stalls, forgets or goes off track. Get all four right and it finishes the job.\n\nLearn how agents really work: link in bio.\n\n#AIAgents #LearnAI #BuildWithAI #Univelcity",
+        "facebook": "An AI agent is four parts.\n\nPlan: decides the steps.\nTools: takes the actions.\nMemory: keeps the context.\nGuardrails: keeps it in bounds.\n\nMiss one and the agent stalls, forgets or goes off track. Get all four right and it finishes the job.\n\nLearn how agents really work: {link}",
+        "x": "An AI agent is four parts:\n\nPlan\nTools\nMemory\nGuardrails\n\nMiss one and it stalls, forgets or goes off track.\n\n{link}",
+        "tiktok": "AI agents in four parts: plan, tools, memory, guardrails. Which one do most demos skip? #aiagents #learnai #buildwithai"
+      }
+    },
+    {
+      "slug": "2026-10-21-langmodel", "date": "2026-10-21", "row_status": "planned", "title": "Build for local languages",
+      "art": {
+        "archetype": "checklist", "bg": "green",
+        "headline": "Build for local languages",
+        "stickers": ["Yoruba", "Hausa", "Igbo"],
+        "title": "Before you build",
+        "items": ["Test with real users", "Where did the data come from?", "Who does it cover?", "What is missing?"]
+      },
+      "captions": {
+        "instagram": "N-ATLAS, an open language model, covers Yoruba, Hausa and Igbo. Before you build with it:\n\n1. Test with real users, early.\n2. Ask where the data came from.\n3. Check who it covers, and who it leaves out.\n4. Name what is missing before your users do.\n\nA model that speaks the language is the start. A product people trust is the goal.\n\nLearn how to build with AI: link in bio.\n\n#LocalLanguageAI #BuildWithAI #LearnAI #Univelcity",
+        "facebook": "N-ATLAS, an open language model, covers Yoruba, Hausa and Igbo. Before you build with it:\n\n1. Test with real users, early.\n2. Ask where the data came from.\n3. Check who it covers, and who it leaves out.\n4. Name what is missing before your users do.\n\nA model that speaks the language is the start. A product people trust is the goal.\n\nLearn how to build with AI: {link}",
+        "x": "Building in Yoruba, Hausa or Igbo? Before you ship:\n\nTest with real users.\nCheck where the data came from.\nAsk who it covers.\nName what is missing.\n\n{link}",
+        "tiktok": "Building an AI tool in Yoruba, Hausa or Igbo? Four checks before you ship. #yoruba #hausa #igbo #learnai"
+      }
+    },
+    {
+      "slug": "2026-10-23-spotai", "date": "2026-10-23", "row_status": "planned", "title": "Can you tell what AI made?",
+      "art": {
+        "archetype": "ab", "bg": "navy",
+        "headline": "Can you tell what [AI made?]",
+        "odd": "B",
+        "prompt": "Check three things:",
+        "checks": [{"icon": "link", "text": "Source"}, {"icon": "magnifying-glass", "text": "Detail"}, {"icon": "eye", "text": "Context"}]
+      },
+      "captions": {
+        "instagram": "Can you tell what AI made?\n\nLook at A and B. One shadow falls the wrong way.\n\nWhen you are not sure, check three things.\nSource: where did it first appear?\nDetail: text, hands, light and shadow.\nContext: does it fit what you already know?\n\nLearn how AI works and you will spot it faster: link in bio.\n\n#AILiteracy #MediaLiteracy #LearnAI #Univelcity",
+        "facebook": "Can you tell what AI made?\n\nLook at A and B. One shadow falls the wrong way.\n\nWhen you are not sure, check three things.\nSource: where did it first appear?\nDetail: text, hands, light and shadow.\nContext: does it fit what you already know?\n\nLearn how AI works and you will spot it faster: {link}",
+        "x": "Can you tell what AI made?\n\nCheck the source, the detail and the context. Learn how it works and you will spot it faster.\n\n{link}",
+        "tiktok": "A or B: which one did AI make? Answer in the comments. #ailiteracy #spottheai #learnai"
+      }
+    }
+  ]
+}

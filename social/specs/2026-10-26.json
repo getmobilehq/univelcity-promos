@@ -1,0 +1,146 @@
+{
+  "week_start": "2026-10-26",
+  "theme": "Think like an [AI builder.]",
+  "campaign": "2026-10-26-think-like-an-ai-builder",
+  "week_status": "review",
+  "notes": [
+    "No copy or artwork refers to the tech-week event or any city, per your 11 Oct steer. The tech-week line in Wednesday's visual notes is left out.",
+    "Friday posts during Global Media and Information Literacy Week without naming it, and uses a neutral science fact as the wrong answer.",
+    "A = V / T is left off the still images; the calendar asks for it at the end of the reels."
+  ],
+  "posts": [
+    {
+      "slug": "2026-10-26-problem",
+      "date": "2026-10-26",
+      "row_status": "planned",
+      "title": "Start with the problem",
+      "art": {
+        "archetype": "focus",
+        "bg": "white",
+        "headline": "Start with the [problem]",
+        "sub": "Find it first. Then build.",
+        "main": {
+          "sticker": "Start here",
+          "icon": "chat-circle-text",
+          "title": "Customer orders get lost in a busy chat.",
+          "note": "A real problem someone has today."
+        },
+        "aside": {
+          "icon": "sparkle",
+          "title": "The newest model",
+          "note": "Can wait."
+        }
+      },
+      "captions": {
+        "instagram": "The best AI products start with a real problem, not the newest model.\n\nA shop owner losing orders in a busy chat does not need the latest model. They need every order caught. Start there, and the right tools become obvious.\n\nFind the problem first. Then build.\n\nLearn to think like an AI builder: link in bio.\n\n#BuildWithAI #AIProducts #LearnAI #Univelcity",
+        "facebook": "The best AI products start with a real problem, not the newest model.\n\nA shop owner losing orders in a busy chat does not need the latest model. They need every order caught. Start there, and the right tools become obvious.\n\nFind the problem first. Then build.\n\nLearn to think like an AI builder: {link}",
+        "x": "The best AI products start with a real problem, not the newest model.\n\nFind the problem first. Then build.\n\n{link}",
+        "tiktok": "Stop starting with the model. Start with the problem. #buildwithai #aiproducts #learnai"
+      }
+    },
+    {
+      "slug": "2026-10-27-systems",
+      "date": "2026-10-27",
+      "row_status": "planned",
+      "title": "More than a prompt",
+      "art": {
+        "archetype": "blocks",
+        "style": "flow",
+        "bg": "navy",
+        "headline": "More than a [prompt]",
+        "sub": "A prompt is one line. A product is a system.",
+        "items": [
+          {
+            "icon": "database",
+            "title": "Data in",
+            "note": "What it knows"
+          },
+          {
+            "icon": "cpu",
+            "title": "The model"
+          },
+          {
+            "icon": "check-circle",
+            "title": "A check",
+            "note": "Catches bad answers"
+          },
+          {
+            "icon": "lifebuoy",
+            "title": "A fallback",
+            "note": "When it gets it wrong"
+          }
+        ],
+        "highlight": 1,
+        "chip": "your prompt"
+      },
+      "captions": {
+        "instagram": "A prompt is one line. A working AI product is a system.\n\nData in: what it knows about your users.\nThe model: does the work.\nA check: catches answers that are off.\nA fallback: the plan for when it gets things wrong.\n\nThe prompt matters. The system is what people can rely on.\n\nLearn to think in systems: link in bio.\n\n#AIEngineering #BuildWithAI #LearnAI #Univelcity",
+        "facebook": "A prompt is one line. A working AI product is a system.\n\nData in: what it knows about your users.\nThe model: does the work.\nA check: catches answers that are off.\nA fallback: the plan for when it gets things wrong.\n\nThe prompt matters. The system is what people can rely on.\n\nLearn to think in systems: {link}",
+        "x": "A prompt is one line. A working AI product is a system:\n\nData in\nThe model\nA check\nA fallback for when it gets things wrong\n\n{link}",
+        "tiktok": "Your prompt is one line. Your product needs four parts. #aiengineering #buildwithai #learnai"
+      }
+    },
+    {
+      "slug": "2026-10-28-buildsmall",
+      "date": "2026-10-28",
+      "row_status": "planned",
+      "title": "Build small, show someone",
+      "art": {
+        "archetype": "flow",
+        "bg": "green",
+        "headline": "Build small, [show someone]",
+        "sub": "Don't wait for the perfect idea.",
+        "steps": [
+          {
+            "kind": "note",
+            "text": "One small idea",
+            "label": "Idea"
+          },
+          {
+            "kind": "screen",
+            "label": "Rough build"
+          },
+          {
+            "kind": "bubble",
+            "text": "Wait, I need this.",
+            "label": "Show someone"
+          }
+        ]
+      },
+      "captions": {
+        "instagram": "Don't wait for the perfect idea.\n\nPick one small problem. Build a rough AI tool for it this week. Show it to one person and watch what they do.\n\nThat reaction will teach you more than another month of planning.\n\nSmall builds count. Browse our AI courses: link in bio.\n\n#BuildInPublic #BuildWithAI #LearnAI #Univelcity",
+        "facebook": "Don't wait for the perfect idea.\n\nPick one small problem. Build a rough AI tool for it this week. Show it to one person and watch what they do.\n\nThat reaction will teach you more than another month of planning.\n\nSmall builds count. Browse our AI courses: {link}",
+        "x": "Don't wait for the perfect idea.\n\nBuild one small AI tool this week. Show it to one person. Learn from what they do.\n\n{link}",
+        "tiktok": "One idea. One rough build. One person to show it to. That is the whole plan this week. #buildwithai #buildinpublic #learnai"
+      }
+    },
+    {
+      "slug": "2026-10-30-check",
+      "date": "2026-10-30",
+      "row_status": "planned",
+      "title": "Check before you share",
+      "art": {
+        "archetype": "chat",
+        "bg": "white",
+        "headline": "Check before you [share]",
+        "message": "Water boils at [90°C] at sea level. Hope that helps!",
+        "confidence": "100% sure",
+        "correction": "It's 100°C. Check before you forward.",
+        "checks": [
+          "Where did this come from?",
+          "Does it match a trusted source?",
+          "Would I put my name on it?"
+        ]
+      },
+      "lint_allow": {
+        "figure": "Deliberately wrong science fact used as the example; not a Univelcity claim."
+      },
+      "captions": {
+        "instagram": "AI can sound completely sure and still be wrong.\n\nWater boils at 100°C at sea level, not 90°C. The wrong answer sounded just as confident.\n\nBefore you share an AI answer, ask:\nWhere did this come from?\nDoes it match a trusted source?\nWould I put my name on it?\n\nLearn how AI works: link in bio.\n\n#AILiteracy #MediaLiteracy #LearnAI #Univelcity",
+        "facebook": "AI can sound completely sure and still be wrong.\n\nWater boils at 100°C at sea level, not 90°C. The wrong answer sounded just as confident.\n\nBefore you share an AI answer, ask:\nWhere did this come from?\nDoes it match a trusted source?\nWould I put my name on it?\n\nLearn how AI works: {link}",
+        "x": "AI can sound completely sure and still be wrong.\n\nBefore you share, ask: where did this come from, does it match a trusted source, and would I put my name on it?\n\n{link}",
+        "tiktok": "Spot the mistake before you hit forward. #ailiteracy #factcheck #learnai"
+      }
+    }
+  ]
+}
