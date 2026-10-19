@@ -1,0 +1,198 @@
+{
+  "week_start": "2026-11-02",
+  "theme": "Stress [test]",
+  "campaign": "test",
+  "posts": [
+    {
+      "slug": "t1-statement",
+      "date": "2026-11-02",
+      "title": "Statement",
+      "art": {
+        "archetype": "statement",
+        "bg": "navy",
+        "headline": "Your skills should keep [pace]",
+        "sub": "One useful AI idea, every week.",
+        "stickers": [
+          "Learn",
+          "Build",
+          "Ship"
+        ]
+      },
+      "captions": {
+        "instagram": "Test caption. Link in bio.",
+        "facebook": "Test caption: {link}",
+        "x": "Test caption {link}",
+        "tiktok": "Test caption #learnai"
+      }
+    },
+    {
+      "slug": "t2-compare-green",
+      "date": "2026-11-03",
+      "title": "Compare on green",
+      "art": {
+        "archetype": "compare",
+        "bg": "green",
+        "headline": "Prototype or [product?]",
+        "sub": "Different jobs, different tools.",
+        "left": {
+          "icon": "pencil-simple",
+          "title": "Prototype",
+          "line": "Proves the idea.",
+          "detail": "Fast, rough, thrown away."
+        },
+        "right": {
+          "icon": "package",
+          "title": "Product",
+          "line": "Earns trust.",
+          "detail": "Tested, measured, supported."
+        }
+      },
+      "captions": {
+        "instagram": "Test caption. Link in bio.",
+        "facebook": "Test caption: {link}",
+        "x": "Test caption {link}",
+        "tiktok": "Test caption #learnai"
+      }
+    },
+    {
+      "slug": "t3-blocks-navy",
+      "date": "2026-11-04",
+      "title": "Numbered on navy",
+      "art": {
+        "archetype": "blocks",
+        "style": "numbered",
+        "bg": "navy",
+        "headline": "Ship an AI feature in [three steps]",
+        "items": [
+          {
+            "icon": "target",
+            "title": "Pick one job",
+            "note": "Small and specific"
+          },
+          {
+            "icon": "flask",
+            "title": "Test it",
+            "note": "With five real users"
+          },
+          {
+            "icon": "chart-line-up",
+            "title": "Measure",
+            "note": "Did it help?"
+          }
+        ],
+        "badge": {
+          "icon": "rocket-launch",
+          "text": "Then ship"
+        },
+        "tune": {
+          "f45": {
+            "shapes": [
+              [
+                "dot",
+                -60,
+                1120,
+                150,
+                "pink"
+              ],
+              [
+                "cross",
+                880,
+                1040,
+                120,
+                "yellow"
+              ]
+            ]
+          }
+        }
+      },
+      "captions": {
+        "instagram": "Test caption. Link in bio.",
+        "facebook": "Test caption: {link}",
+        "x": "Test caption {link}",
+        "tiktok": "Test caption #learnai"
+      }
+    },
+    {
+      "slug": "t4-checklist-white",
+      "date": "2026-11-05",
+      "title": "Checklist on white",
+      "art": {
+        "archetype": "checklist",
+        "bg": "white",
+        "headline": "Before you trust an [AI answer]",
+        "title": "Ask yourself",
+        "items": [
+          "Is there a source?",
+          "Does it match one I trust?",
+          "Would I sign my name to it?"
+        ]
+      },
+      "captions": {
+        "instagram": "Test caption. Link in bio.",
+        "facebook": "Test caption: {link}",
+        "x": "Test caption {link}",
+        "tiktok": "Test caption #learnai"
+      }
+    },
+    {
+      "slug": "t5-flow-navy",
+      "date": "2026-11-06",
+      "title": "Flow on navy",
+      "art": {
+        "archetype": "flow",
+        "bg": "navy",
+        "headline": "Learn, build, [repeat]",
+        "sub": "Small loops beat big plans.",
+        "steps": [
+          {
+            "kind": "icon",
+            "icon": "book-open",
+            "label": "Learn"
+          },
+          {
+            "kind": "icon",
+            "icon": "hammer",
+            "label": "Build"
+          },
+          {
+            "kind": "icon",
+            "icon": "arrows-clockwise",
+            "label": "Repeat"
+          }
+        ]
+      },
+      "captions": {
+        "instagram": "Test caption. Link in bio.",
+        "facebook": "Test caption: {link}",
+        "x": "Test caption {link}",
+        "tiktok": "Test caption #learnai"
+      }
+    },
+    {
+      "slug": "t6-chat-navy",
+      "date": "2026-11-07",
+      "title": "Chat on navy",
+      "art": {
+        "archetype": "chat",
+        "bg": "navy",
+        "headline": "Confident is not the same as [correct]",
+        "message": "The Eiffel Tower is in [Rome]. Happy to help!",
+        "confidence": "Totally sure",
+        "correction": "It's in Paris. Check the source.",
+        "checks": [
+          "Where is this from?",
+          "Can I verify it?"
+        ]
+      },
+      "captions": {
+        "instagram": "Test caption. Link in bio.",
+        "facebook": "Test caption: {link}",
+        "x": "Test caption {link}",
+        "tiktok": "Test caption #learnai"
+      }
+    }
+  ],
+  "notes": [
+    "Fixture: exercises archetypes on untested backgrounds."
+  ]
+}
