@@ -28,7 +28,10 @@ from .lint import check
 
 GOLDEN_SPECS = ["specs/2026-10-19.json", "specs/2026-10-26.json"]
 BASE = SOCIAL / "fixtures" / "golden"
-TOLERANCE = 0.002   # share of pixels allowed to differ by more than 40/255
+# Share of pixels allowed to differ by more than 40/255. The baselines came from the cloud image's
+# Chromium; GitHub's ubuntu-latest with Playwright 1.64 (Chrome 156) differs by up to 1.52% through
+# glyph anti-aliasing alone (check_f45), so 0.2% became 1.6%. Still catches an 8px block shift (>2%).
+TOLERANCE = 0.016
 
 
 def diff_ratio(a: pathlib.Path, b: pathlib.Path) -> float:
