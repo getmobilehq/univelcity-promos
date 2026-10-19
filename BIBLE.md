@@ -179,7 +179,8 @@ tesla/
 ├── public/
 │   ├── audio/                        mp3 + meta + captions
 │   └── logo-*.png
-└── Univelcity Design System/         canonical brand kit
+├── Univelcity Design System/         canonical brand kit
+└── social/                          static social posts (Design System V3), see §18
 ```
 
 Composition IDs are stable:
@@ -558,3 +559,14 @@ You should see one row, `LEARN_MORE`, 5 bodies · 5 titles, `dry-run`.
 8. Do not `--live` publish without pinned Meta IDs and an explicit ask.
 
 The README checklist is complete for **creative production**. The remaining checklist is **go-live**: pay ElevenLabs if you want tighter captions, put Meta tokens in `.env`, build the campaign in Ads Manager, upload, unpause.
+
+---
+
+## 18. Static social posts
+
+`social/` is a separate kit for the weekly **static** posts (Instagram and Facebook 4:5, X 16:9, TikTok 9:16). A scheduled agent reads the Meta content calendar every Monday and builds the following week as drafts for review; it never posts and never edits the calendar.
+
+- **Brand:** statics use **Univelcity Design System V3** (Fira Sans, Mulish, pop shapes) with the rules in `social/BRAND.md`. The videos in this repo stay on v2026.1 until they are aligned separately.
+- **Stack:** Python and Playwright, not Remotion. Specs are JSON data; layouts are code (`social/social_kit/`).
+- **Start here:** `social/HANDOFF.md` (state, decisions, build plan), then `social/AGENT.md` (the weekly procedure) and `social/CLAUDE.md` (commands).
+- **Test:** `python3 -m social_kit.selftest` from `social/`, also run by `.github/workflows/social-selftest.yml` on PRs that touch `social/`.

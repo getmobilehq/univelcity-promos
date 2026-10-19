@@ -78,6 +78,10 @@ Brand colors and type follow **Univelcity Design System v2026.1**: navy `#002859
 
 On-screen URLs use the live custom domain (`univelcity.com`). The Netlify subdomain still works as a fallback.
 
+## Static social posts
+
+Weekly static posts (Instagram, Facebook, X, TikTok) live in [`social/`](social/): a Python and Playwright kit plus the agent procedure that turns the Meta content calendar into review-ready drafts. Statics use **Univelcity Design System V3** (Fira Sans, Mulish, pop shapes), not the v2026.1 system above. Start with [`social/HANDOFF.md`](social/HANDOFF.md); commands are in [`social/CLAUDE.md`](social/CLAUDE.md). CI runs `python3 -m social_kit.selftest` on PRs that touch `social/`.
+
 ## Voiceover (ElevenLabs — Path A)
 
 One VO file per creative (shared across all Meta formats). Generated offline, then baked into renders.
