@@ -34,7 +34,10 @@ The output is drafts for human approval. The agent never posts, never edits the 
 
 ```
 Sheet (Drive connector read_file_content)
-  └─▶ agent writes specs/<week>.json   (archetype + on-image copy + captions + notes for Joseph)
+  └─▶ agent saves out/<week>/calendar.txt
+        └─▶ calendar.py parse → rows.json → scaffold → specs/<week>.json skeleton
+              └─▶ agent fills art + captions + notes for Joseph
+                    └─▶ calendar.py validate   (no row lost or invented, slug/date/url/status unchanged)
         └─▶ lint.py   errors block; warnings go in the report
               └─▶ build.py   Chromium renders, WARN on overflow or shape-over-text/logo, contact sheets
                     └─▶ agent inspects sheets, fixes via art.tune (≤3 rounds)
@@ -49,14 +52,16 @@ Sheet (Drive connector read_file_content)
 | `AGENT.md` | The weekly procedure, failure handling, archetype guide, spec schema. The scheduled task executes this |
 | `BRAND.md` | Visual and copy rules (Design System V3 plus Joseph's standing rules) |
 | `CLAUDE.md` | Working rules for Claude Code in this folder |
+| `social_kit/calendar.py` | Calendar ingestion: `parse` connector text to rows.json, `scaffold` the spec skeleton, `validate` a spec against the calendar |
 | `social_kit/kit.py` | Tokens, vendored fonts, logo choice per background, Phosphor icons, shapes, footer, page frame |
 | `social_kit/archetypes.py` | Nine layouts (`compare`, `blocks` numbered/flow, `checklist`, `ab`, `focus`, `flow`, `chat`, `statement`) with tuned defaults per format in `D`; specs override with `art.tune.<fmt>` |
 | `social_kit/build.py` | Spec validation, rendering, overflow and overlap checks, contact sheets |
 | `social_kit/lint.py` | Brand and platform lint; per-post `lint_allow` with reasons; spec-level `allow_urgency` |
 | `social_kit/pack.py` | Pack, zip, review page, Drive doc and email text |
-| `social_kit/selftest.py` | Regression test (lint, planted errors, 24 golden renders, stress fixture) |
+| `social_kit/selftest.py` | Regression test (lint, planted errors, 24 golden renders, stress fixture, calendar parse/scaffold/validate) |
 | `brand/` | Vendored V3 fonts (OFL) and approved logo masters |
 | `specs/` | One JSON per week. The two existing weeks are the approved golden set |
+| `fixtures/calendar_2026-10-19.txt` | Connector output for the sheet on 19 Oct 2026, used by the calendar tests |
 | `fixtures/stress.json` | Archetypes on untested backgrounds, plus a worked `tune` example |
 | `out/` | Renders and packs (gitignored) |
 
@@ -80,7 +85,7 @@ Sheet (Drive connector read_file_content)
 1. **Drive gets no images.** The Drive MCP connector only takes base64 typed through the model, which isn't viable for 16 PNGs a week. Artwork lives on the review page and in the zip.
 2. **Truncated calendar cells.** `read_file_content` cuts long cells (visual_notes, notes) with `...`. The agent flags them. `download_file_content` exports only the first tab as CSV/TSV. Direct HTTP to docs.google.com is blocked by the sandbox proxy.
 3. **No Log tab write-back.** There is no Sheets write tool available to the agent.
-4. **Calendar parsing is done by the model.** The agent reads the connector's markdown-table text and transcribes rows into the spec by hand, which is the main source of possible error (Phase 2 fixes this).
+4. **Calendar parsing depends on the connector's text format.** Since Phase 2, `calendar.py` parses the connector's markdown tables and `validate` checks the spec against them, so rows are no longer transcribed by hand. If the connector changes its output format, `parse` fails loudly and `fixtures/calendar_2026-10-19.txt` shows what it expects. The agent still has to save the connector output to a file itself.
 5. **The baselines are platform-specific.** They were rendered on Linux Chromium; macOS may differ through font hinting.
 6. **No CI.** The self-test only runs when someone runs it.
 

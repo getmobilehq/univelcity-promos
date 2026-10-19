@@ -10,7 +10,7 @@ You never post to any platform, never edit the calendar and never invent facts. 
 |---|---|
 | Content calendar | Google Sheet `12GmHVmubkwIo2ma9jzEItHdHI7awwkLKrdTPk7v-Yp8` (tabs: Weeks, Calendar, Courses, Log) |
 | Brand rules | `social/BRAND.md` (read it every run) |
-| Kit | `social/social_kit/` (kit, archetypes, build, lint, pack) |
+| Kit | `social/social_kit/` (calendar, kit, archetypes, build, lint, pack) |
 | Worked examples | `social/specs/2026-10-19.json`, `social/specs/2026-10-26.json` (approved weeks, match them for tone and density) |
 | Stress fixture | `social/fixtures/stress.json` (every archetype on other backgrounds; shows `tune`) |
 | Joseph | joseph@univelcity.com |
@@ -38,38 +38,55 @@ python3 -c "import playwright, PIL"   # both are preinstalled; pip install --bre
 
 Chromium is preinstalled for Playwright. Don't run `playwright install`.
 
-### 2. Read the calendar
+### 2. Read and parse the calendar
 
-Call the Google Drive connector `read_file_content` on the sheet ID. From the result:
+Call the Google Drive connector `read_file_content` on the sheet ID. Save its output exactly as returned (the JSON, or the `fileContent` text inside it) to `out/<week_start>/calendar.txt`, then parse it. Don't transcribe rows by hand.
 
-- **Weeks** tab: the row whose `week_start` is the target week (theme, status, goal, notes).
-- **Calendar** tab: every row whose `week` is the target week. Ignore rows with status `skip`.
-- **Courses** tab: titles, levels and durations for course rows.
+```bash
+mkdir -p out/<week_start>   # then write calendar.txt there
+python3 -m social_kit.calendar parse out/<week_start>/calendar.txt --week <week_start>
+```
 
-Long cells come back cut off and end in `...`. The copy columns (hook, primary_text, headline, description) are short and arrive whole. If a cut-off visual_notes or notes cell might hold an instruction you need, say so in `notes` and work from what you have.
+This writes `out/<week_start>/rows.json`: the Weeks row for the target week (theme, status, goal, notes), every Calendar row for the week except `skip`, sorted by date, with course rows joined to the Courses tab (`course`: title, level, duration). Each row's `slug` is its `utm_content`, and `truncated` lists any cell that came back cut off with `...`. The copy columns (hook, primary_text, headline, description) are short and arrive whole.
 
-**No rows for the target week?** The content agent may be late. If the London time is before 15:00 and this run hasn't already retried, use `send_later` to deliver this same instruction back into this session in 2 hours, and stop. Otherwise email Joseph: "No calendar rows for the week of <date>, so no posts were built." Then stop.
+If parse stops because the connector returned fewer rows than the tab holds, retry `read_file_content` once. If it still stops, follow "Sheet unreadable" under Failure handling.
 
-### 3. Plan each post
+**No rows for the target week?** (parse exits 3.) The content agent may be late. If the London time is before 15:00 and this run hasn't already retried, use `send_later` to deliver this same instruction back into this session in 2 hours, and stop. Otherwise email Joseph: "No calendar rows for the week of <date>, so no posts were built." Then stop.
 
-For each row, in date order:
+### 3. Scaffold the spec and plan each post
+
+```bash
+python3 -m social_kit.calendar scaffold --week <week_start>
+```
+
+This writes `specs/<week_start>.json` with one post per row. Each post already has its slug, date, row_status, title (the calendar headline), url (the row's destination_url), and a `source` block holding the row's hook, primary_text, headline, description, visual_notes and notes verbatim. It also has a note for each cut-off cell. `art` and `captions` are empty for you to fill. Work from `source` and `rows.json`. Don't change slug, date, url or row_status, and don't add or drop posts: step 5 checks them against the calendar.
+
+Add brackets to `theme` for the accent colour. You may shorten `campaign` if the theme is long.
+
+Then plan each post, in date order:
 
 1. **Pick an archetype** from the guide below, using the hook, headline and visual_notes. Use `statement` only when nothing else fits.
 2. **Pick a background**, rotating navy, white and green so neighbouring days differ. Mirror the worked examples.
 3. **Write the on-image copy.**
-   - The headline is the calendar `headline`, in sentence case, ideally 30 characters or fewer. Put one or two words in `[brackets]` for the accent colour.
+   - The headline is the calendar `headline`, in sentence case, ideally 30 characters or fewer. Put one or two words in `[brackets]` for the accent colour. Leave the post's `title` as the calendar headline; if you must change it, add a note that quotes the calendar headline.
    - The `sub` line is optional and 45 characters or fewer.
    - Build the diagram's labels from primary_text and visual_notes. Keep each label to 2 to 5 words.
-4. **Set the destination.** Brand rows use `https://univelcity.com/courses`. Course rows use their `destination_url`, and their captions may name the course with its level and duration from the Courses tab.
+4. **The destination is already set** from the row's `destination_url`. Course rows' captions may name the course with its level and duration from `source.course`.
 5. **Apply BRAND.md.** Where the calendar row breaks a rule, follow the rule, rewrite as little as possible, and add a note saying what changed and why. That covers geography, model or vendor names, events, urgency and unverified figures.
 
 ### 4. Write the captions
 
 Base them on the row's `primary_text` and hook, and follow the platform shapes in BRAND.md. Use `{link}` where the link goes; the pack adds UTM tags. Instagram and TikTok say "link in bio" instead of a URL. Never add facts that aren't in the row.
 
-### 5. Write the spec
+### 5. Finish the spec and validate it
 
-Save `social/specs/<week_start>.json` using the schema below. `notes` is Joseph's decision list, written to him as "you". Be specific there: what you changed against the calendar, rule conflicts, cut-off cells, and anything a human must decide. Don't use it to describe your process.
+Fill `art` and `captions` in `specs/<week_start>.json` (schema below). `notes` is Joseph's decision list, written to him as "you". Keep the scaffolded cut-off-cell notes, rewording them if that helps. Be specific there: what you changed against the calendar, rule conflicts, cut-off cells, and anything a human must decide. Don't use it to describe your process.
+
+```bash
+python3 -m social_kit.calendar validate specs/<week_start>.json
+```
+
+Validate checks the spec against `rows.json`: no row lost or invented, and slug, date, url and row_status unchanged. A `title` that differs from the calendar headline needs a note quoting that headline. Fix every mismatch before you lint. It exits 1 while any remain.
 
 ### 6. Lint until clean
 
@@ -160,6 +177,7 @@ Icons are Phosphor names in the bold weight (`path`, `wrench`, `database`, `shie
     "row_status": "planned | review | ready",
     "title": "Calendar headline",
     "url": "https://univelcity.com/courses",
+    "source": {"hook": "...", "primary_text": "...", "headline": "...", "description": "...", "visual_notes": "...", "notes": "..."},
     "art": {"archetype": "focus", "bg": "white", "headline": "Start with the [problem]", "sub": "...", "tune": {}},
     "lint_allow": {},
     "captions": {"instagram": "...", "facebook": "... {link}", "x": "... {link}", "tiktok": "..."}
@@ -167,4 +185,4 @@ Icons are Phosphor names in the bold weight (`path`, `wrench`, `database`, `shie
 }
 ```
 
-Use the row's `utm_content` as the slug when the calendar provides one. Posts whose `row_status` isn't `ready` are labelled Draft on the review page.
+Scaffold fills slug, date, row_status, title, url and source from the calendar: the slug is the row's `utm_content`, or the date plus the headline's first words when the row has none. Posts whose `row_status` isn't `ready` are labelled Draft on the review page.

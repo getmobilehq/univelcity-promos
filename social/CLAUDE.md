@@ -7,6 +7,9 @@ Static social posts kit and weekly agent. Read **HANDOFF.md** first for state, d
 ```bash
 npm install                                    # Phosphor icons (once)
 python3 -m social_kit.selftest                 # MUST pass before every commit that touches social_kit/
+python3 -m social_kit.calendar parse out/<week>/calendar.txt --week <week>   # -> out/<week>/rows.json
+python3 -m social_kit.calendar scaffold --week <week>                         # -> specs/<week>.json skeleton
+python3 -m social_kit.calendar validate specs/<week>.json                     # spec still matches the calendar
 python3 -m social_kit.lint  specs/<week>.json
 python3 -m social_kit.build specs/<week>.json [--only <slug part>]
 python3 -m social_kit.pack  specs/<week>.json [--page-url URL]
