@@ -23,7 +23,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - run: pip install playwright pillow
+      # Pinned: the golden baselines come from this Chromium build. Bump only with a re-baseline.
+      - run: pip install playwright==1.64.0 pillow
       - run: playwright install --with-deps chromium
       - run: npm --prefix . ci
       - run: python3 -m social_kit.selftest

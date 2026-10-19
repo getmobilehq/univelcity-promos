@@ -86,8 +86,8 @@ Sheet (Drive connector read_file_content)
 2. **Truncated calendar cells.** `read_file_content` cuts long cells (visual_notes, notes) with `...`. The agent flags them. `download_file_content` exports only the first tab as CSV/TSV. Direct HTTP to docs.google.com is blocked by the sandbox proxy.
 3. **No Log tab write-back.** There is no Sheets write tool available to the agent.
 4. **Calendar parsing depends on the connector's text format.** Since Phase 2, `calendar.py` parses the connector's markdown tables and `validate` checks the spec against them, so rows are no longer transcribed by hand. If the connector changes its output format, `parse` fails loudly and `fixtures/calendar_2026-10-19.txt` shows what it expects. The agent still has to save the connector output to a file itself.
-5. **The baselines are platform-specific.** They were rendered on Linux Chromium; macOS may differ through font hinting.
-6. **No CI.** The self-test only runs when someone runs it.
+5. **The baselines are platform-specific.** Since 19 Oct they are CI's renders (ubuntu-latest, Playwright 1.64.0 pinned in the workflow). macOS and the cloud session image differ by about 0.3 to 1.5% through font hinting, which fails the 0.2% check. Bumping Playwright means re-baselining.
+6. **CI covers PRs only.** `.github/workflows/social-selftest.yml` runs the self-test on PRs that touch `social/`; nothing checks the weekly runs themselves.
 
 ## 6. Build plan
 

@@ -32,10 +32,9 @@ from .lint import check
 
 GOLDEN_SPECS = ["specs/2026-10-19.json", "specs/2026-10-26.json"]
 BASE = SOCIAL / "fixtures" / "golden"
-# Share of pixels allowed to differ by more than 40/255. The baselines came from the cloud image's
-# Chromium; GitHub's ubuntu-latest with Playwright 1.64 (Chrome 156) differs by up to 1.52% through
-# glyph anti-aliasing alone (check_f45), so 0.2% became 1.6%. Still catches an 8px block shift (>2%).
-TOLERANCE = 0.016
+# Share of pixels allowed to differ by more than 40/255. Baselines are rendered by CI (ubuntu-latest,
+# Playwright 1.64.0 / Chrome 156), so run there or in a matching Linux image; macOS differs by ~1% through hinting.
+TOLERANCE = 0.002
 CALENDAR = SOCIAL / "fixtures" / "calendar_2026-10-19.txt"
 
 

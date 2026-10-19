@@ -15,7 +15,7 @@ python3 -m social_kit.build specs/<week>.json [--only <slug part>]
 python3 -m social_kit.pack  specs/<week>.json [--page-url URL]
 ```
 
-Local setup on macOS: `pip install playwright pillow && playwright install chromium`. The golden baselines were rendered on Linux Chromium. If the self-test fails locally with small diffs spread across every image (font hinting), run it in a Linux container before trusting it. Don't re-baseline to make a local run pass.
+Local setup on macOS: `pip install playwright pillow && playwright install chromium`. The golden baselines are rendered by CI (`.github/workflows/social-selftest.yml`: ubuntu-latest, Playwright 1.64.0 / Chrome 156) and the pixel tolerance is 0.2%, so a macOS run fails with ~1% diffs spread across every image (font hinting). Trust CI, or a Linux image with the same Playwright, not a local Mac run. Don't re-baseline to make a local run pass. To re-baseline after a reviewed visual change, take the renders from a failing CI run's `social-renders` artifact.
 
 ## Rules
 
