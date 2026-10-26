@@ -1,0 +1,237 @@
+{
+  "week_start": "2026-11-02",
+  "theme": "Find your [starting point]",
+  "campaign": "2026-11-02-find-your-starting-point",
+  "week_status": "review",
+  "allow_urgency": false,
+  "notes": [
+    "No copy or artwork names or rides any event, per your 11 Oct steer. Thursday's safety post lands during the AI Safety Nigeria Summit (4-5 Nov) and doesn't mention it.",
+    "Wednesday's visual notes ask for a 'Yaba-style workspace'. The artwork leaves out the setting because of the no-geography rule.",
+    "Monday's and Wednesday's visual notes describe a person (a young Nigerian learner, a product thinker). The stills use diagrams instead, because of the no-real-people and no-geography rules.",
+    "Monday names the two paths as 'builder path' and 'product path', and Tuesday lists the five builder-path questions, following the week's mirror of /courses. No course is named or sold.",
+    "On Tuesday's image, 'Can it act on its own?' is shortened to 'Can it act alone?' so all five steps fit. The captions keep the calendar wording.",
+    "A = V / T is left off the still images. The calendar asks for it at the end of the reels.",
+    "All four rows are still 'planned', so the review page labels every post Draft. W/c 12, 19 and 26 Oct are also still waiting in review."
+  ],
+  "posts": [
+    {
+      "slug": "2026-11-02-firststep",
+      "date": "2026-11-02",
+      "row_status": "planned",
+      "title": "Pick your first step",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "compare",
+        "bg": "navy",
+        "headline": "Pick your [first step]",
+        "sub": "You don't need to know everything.",
+        "left": {
+          "icon": "wrench",
+          "title": "Build",
+          "line": "Make it work.",
+          "detail": "From idea to a working tool."
+        },
+        "right": {
+          "icon": "target",
+          "title": "Product",
+          "line": "Shape the idea.",
+          "detail": "What's worth building, and for whom."
+        },
+        "tune": {
+          "f45": {
+            "hl": 150,
+            "hlw": 600
+          },
+          "f916": {
+            "hl": 160,
+            "hlw": 640
+          },
+          "f169": {
+            "hlw": 470
+          }
+        }
+      },
+      "captions": {
+        "instagram": "You don't need to know everything about AI to start.\n\nYou just need to pick your first step. Want to make things work with AI? Start on the builder path. Want to decide what's worth building, and for whom? Start on the product path.\n\nPick one. We'll coach you from there.\n\nFind your starting point: link in bio.\n\n#LearnAI #BuildWithAI #AIProducts #Univelcity",
+        "facebook": "You don't need to know everything about AI to start.\n\nYou just need to pick your first step. Want to make things work with AI? Start on the builder path. Want to decide what's worth building, and for whom? Start on the product path.\n\nPick one. We'll coach you from there.\n\nFind your starting point: {link}",
+        "x": "You don't need to know everything about AI to start.\n\nPick your first step: build it, or decide what's worth building. We'll coach you from there.\n\n{link}",
+        "tiktok": "Build or product: which path would you pick first? #learnai #buildwithai #aiproducts"
+      }
+    },
+    {
+      "slug": "2026-11-03-builderpath",
+      "date": "2026-11-03",
+      "row_status": "planned",
+      "title": "Five questions, one path",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "blocks",
+        "style": "numbered",
+        "bg": "white",
+        "headline": "Five questions, [one path]",
+        "items": [
+          {
+            "icon": "check-circle",
+            "title": "Does it work?"
+          },
+          {
+            "icon": "shield-check",
+            "title": "Does it hold up?"
+          },
+          {
+            "icon": "robot",
+            "title": "Can it act alone?"
+          },
+          {
+            "icon": "flask",
+            "title": "Can you prove it?"
+          },
+          {
+            "icon": "rocket-launch",
+            "title": "Will it scale?"
+          }
+        ],
+        "badge": {
+          "icon": "path",
+          "text": "= the builder path"
+        },
+        "tune": {
+          "f45": {
+            "top": 110,
+            "hl": 110,
+            "mt": 40,
+            "h": 106,
+            "gap": 14,
+            "t": 44,
+            "badge": 40,
+            "post_mt": 34,
+            "shapes": [
+              [
+                "dot",
+                900,
+                40,
+                120,
+                "pink"
+              ],
+              [
+                "cross",
+                900,
+                1110,
+                100,
+                "yellow"
+              ]
+            ]
+          },
+          "f916": {
+            "top": 180,
+            "hl": 120,
+            "mt": 50,
+            "h": 120,
+            "gap": 16,
+            "t": 48,
+            "badge": 42,
+            "post_mt": 40,
+            "shapes": [
+              [
+                "dot",
+                880,
+                -30,
+                150,
+                "pink"
+              ],
+              [
+                "cross",
+                880,
+                1230,
+                130,
+                "yellow"
+              ],
+              [
+                "dot",
+                560,
+                1640,
+                520,
+                "blue"
+              ]
+            ]
+          },
+          "f169": {
+            "by": 80,
+            "h": 116,
+            "gap": 14,
+            "t": 44
+          }
+        }
+      },
+      "captions": {
+        "instagram": "Every step on the builder path answers a bigger question.\n\nDoes it work?\nDoes it hold up?\nCan it act on its own?\nCan you prove it?\nWill it scale?\n\nYou don't answer them all at once. Answer one, then take the next step.\n\nSee the builder path: link in bio.\n\n#BuildWithAI #AIEngineering #LearnAI #Univelcity",
+        "facebook": "Every step on the builder path answers a bigger question.\n\nDoes it work?\nDoes it hold up?\nCan it act on its own?\nCan you prove it?\nWill it scale?\n\nYou don't answer them all at once. Answer one, then take the next step.\n\nSee the builder path: {link}",
+        "x": "Five questions, one path:\n\nDoes it work?\nDoes it hold up?\nCan it act on its own?\nCan you prove it?\nWill it scale?\n\n{link}",
+        "tiktok": "Five questions every AI builder answers. Which one are you on? #buildwithai #aiengineering #learnai"
+      }
+    },
+    {
+      "slug": "2026-11-04-product",
+      "date": "2026-11-04",
+      "row_status": "planned",
+      "title": "Shape what gets built",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "focus",
+        "bg": "green",
+        "headline": "Shape what gets [built]",
+        "sub": "No code needed to work in AI.",
+        "main": {
+          "sticker": "Worth building",
+          "icon": "users-three",
+          "title": "The idea a real user needs.",
+          "note": "Decided after a quick user call."
+        },
+        "aside": {
+          "icon": "note-pencil",
+          "title": "Everything else",
+          "note": "Not yet."
+        }
+      },
+      "captions": {
+        "instagram": "You don't have to write code to work in AI.\n\nSomeone has to decide what's worth building, and for whom. It starts with a quick call with a real user, then sorting the ideas into 'worth building' and 'not yet'.\n\nThat's the product path.\n\nShape what gets built: link in bio.\n\n#AIProducts #ProductManagement #LearnAI #Univelcity",
+        "facebook": "You don't have to write code to work in AI.\n\nSomeone has to decide what's worth building, and for whom. It starts with a quick call with a real user, then sorting the ideas into 'worth building' and 'not yet'.\n\nThat's the product path.\n\nShape what gets built: {link}",
+        "x": "You don't have to write code to work in AI.\n\nSomeone has to decide what's worth building, and for whom.\n\n{link}",
+        "tiktok": "No code, still in AI. Who decides what gets built? #aiproducts #productmanagement #learnai"
+      }
+    },
+    {
+      "slug": "2026-11-05-safety",
+      "date": "2026-11-05",
+      "row_status": "planned",
+      "title": "Test AI before it ships",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "checklist",
+        "bg": "navy",
+        "headline": "Test AI before it [ships]",
+        "title": "Before it ships",
+        "items": [
+          "Who could this get wrong?",
+          "What happens when it fails?",
+          "Who needs to know?"
+        ],
+        "tune": {
+          "f169": {
+            "hl": 104
+          },
+          "f916": {
+            "hl": 128,
+            "hlw": 820
+          }
+        }
+      },
+      "captions": {
+        "instagram": "Care whether AI is fair and safe? That's a starting point too.\n\nThe people who test AI help decide when it's ready. Before a release, they ask:\nWho could this get wrong?\nWhat happens when it fails?\nWho needs to know?\n\nIf one check flags a problem, the release waits until it's fixed.\n\nSafety starts with tests: link in bio.\n\n#AISafety #AIEvals #LearnAI #Univelcity",
+        "facebook": "Care whether AI is fair and safe? That's a starting point too.\n\nThe people who test AI help decide when it's ready. Before a release, they ask:\nWho could this get wrong?\nWhat happens when it fails?\nWho needs to know?\n\nIf one check flags a problem, the release waits until it's fixed.\n\nSafety starts with tests: {link}",
+        "x": "Care whether AI is fair and safe? That's a starting point too.\n\nThe people who test AI help decide when it's ready.\n\n{link}",
+        "tiktok": "Would you hold the release? Three checks before AI ships. #aisafety #aievals #learnai"
+      }
+    }
+  ]
+}
