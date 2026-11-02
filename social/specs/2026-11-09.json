@@ -1,0 +1,191 @@
+{
+  "week_start": "2026-11-09",
+  "theme": "Build AI that works [here]",
+  "campaign": "2026-11-09-build-ai-that-works-here",
+  "week_status": "review",
+  "allow_urgency": false,
+  "notes": [
+    "Monday's calendar copy says 'Great AI for Nigeria'. Brand copy can't name a country, so the caption reads 'Great AI works on a low-cost phone, a patchy network and a tight budget'. The headline 'Build AI that works here' is kept as written; 'here' names no place. If you'd rather drop 'here' too, the fallback is 'Build AI for real conditions'.",
+    "Monday's visual notes show the battery at 12%. The still leaves that number off so the image carries no figures; the three design checks (light on data, works on a slow network, cheap to run) carry the idea instead.",
+    "Tuesday's visual notes compare three model cards (small, medium, huge). The still simplifies this to biggest versus right-size so it reads at phone size. No speed or cost numbers are shown because the row gives none.",
+    "Thursday mentions 'your aunty's shop' from the calendar as written. The hook's 'class group' example is left out of the art to keep it to one person.",
+    "A = V / T is left off the still images, as in previous weeks; the calendar asks for it at the end of the reels.",
+    "The week's background mood (a national tech conference and a student hackathon this week, several smaller model launches) is not named or referred to anywhere, per your 11 Oct steer.",
+    "All four rows are still 'planned' in the calendar, so every post is labelled Draft on the review page."
+  ],
+  "posts": [
+    {
+      "slug": "2026-11-09-workshere",
+      "date": "2026-11-09",
+      "row_status": "planned",
+      "title": "Build AI that works here",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "blocks",
+        "style": "numbered",
+        "bg": "navy",
+        "headline": "Build AI that works [here]",
+        "sub": "Design for real conditions from day one.",
+        "items": [
+          {
+            "icon": "device-mobile",
+            "title": "Light on data",
+            "note": "Runs on a low-cost phone"
+          },
+          {
+            "icon": "cell-tower",
+            "title": "Slow network ready",
+            "note": "Still answers on one bar"
+          },
+          {
+            "icon": "coins",
+            "title": "Cheap to run",
+            "note": "Fits a tight budget"
+          }
+        ],
+        "badge": {
+          "icon": "check-circle",
+          "text": "Built for real life"
+        }
+      },
+      "lint_allow": {},
+      "captions": {
+        "instagram": "Great AI has to work on a low-cost phone, a patchy network and a tight budget.\n\nBuilders design for that from day one. Light on data. Ready for a slow network. Cheap to run.\n\nIf it only works on fast wifi and a new phone, it doesn't work for most people.\n\nWe'll show you how to build for real conditions: link in bio.\n\n#BuildWithAI #AIEngineering #LearnAI #Univelcity",
+        "facebook": "Great AI has to work on a low-cost phone, a patchy network and a tight budget.\n\nBuilders design for that from day one. Light on data. Ready for a slow network. Cheap to run.\n\nIf it only works on fast wifi and a new phone, it doesn't work for most people.\n\nWe'll show you how to build for real conditions: {link}",
+        "x": "Great AI works on a low-cost phone, a patchy network and a tight budget.\n\nBuilders design for that from day one.\n\n{link}",
+        "tiktok": "Would your AI app still work on one bar of signal? #buildwithai #aiengineering #learnai"
+      }
+    },
+    {
+      "slug": "2026-11-10-rightsize",
+      "date": "2026-11-10",
+      "row_status": "planned",
+      "title": "Right size for the job",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "compare",
+        "bg": "white",
+        "headline": "Right size for the [job]",
+        "sub": "Bigger isn't always better.",
+        "left": {
+          "icon": "cpu",
+          "title": "The biggest model",
+          "line": "Slower. Costs more.",
+          "detail": "Overkill for a simple job."
+        },
+        "right": {
+          "icon": "lightning",
+          "title": "A smaller model",
+          "line": "Faster. Cheaper.",
+          "detail": "Good enough for the job."
+        }
+      },
+      "lint_allow": {},
+      "captions": {
+        "instagram": "The biggest AI model isn't always the right one.\n\nSorting customer messages for a small shop doesn't need the largest model you can find. A smaller one can be faster, cheaper and good enough for the job.\n\nPick the model that fits the task, not the headlines.\n\nLearn to choose well: link in bio.\n\n#AIEngineering #BuildWithAI #LearnAI #Univelcity",
+        "facebook": "The biggest AI model isn't always the right one.\n\nSorting customer messages for a small shop doesn't need the largest model you can find. A smaller one can be faster, cheaper and good enough for the job.\n\nPick the model that fits the task, not the headlines.\n\nLearn to choose well: {link}",
+        "x": "The biggest AI model isn't always the right one.\n\nA smaller one can be faster, cheaper and good enough. Learn to choose well.\n\n{link}",
+        "tiktok": "Big model or small model? Most jobs need the small one. #aiengineering #buildwithai #learnai"
+      }
+    },
+    {
+      "slug": "2026-11-11-resume",
+      "date": "2026-11-11",
+      "row_status": "planned",
+      "title": "Agents that pick up again",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "blocks",
+        "style": "flow",
+        "bg": "green",
+        "headline": "Agents that pick up [again]",
+        "sub": "The network drops. The work doesn't.",
+        "items": [
+          {
+            "icon": "package",
+            "title": "Check stock",
+            "note": "Done"
+          },
+          {
+            "icon": "note-pencil",
+            "title": "Draft a reply",
+            "note": "Network dropped here"
+          },
+          {
+            "icon": "paper-plane-tilt",
+            "title": "Send the order",
+            "note": "Next"
+          }
+        ],
+        "highlight": 1,
+        "chip": "saved progress"
+      },
+      "lint_allow": {},
+      "captions": {
+        "instagram": "When the network drops, a well-built AI agent picks up where it left off.\n\nCheck stock. Draft a reply. Send the order. If the connection cuts out halfway, a good agent saves its progress and carries on from the same step. A poorly built one starts again from step one.\n\nOn a patchy network, that difference is everything.\n\nWe'll show you how to build agents that recover: link in bio.\n\n#AIAgents #BuildWithAI #LearnAI #Univelcity",
+        "facebook": "When the network drops, a well-built AI agent picks up where it left off.\n\nCheck stock. Draft a reply. Send the order. If the connection cuts out halfway, a good agent saves its progress and carries on from the same step. A poorly built one starts again from step one.\n\nOn a patchy network, that difference is everything.\n\nWe'll show you how to build agents that recover: {link}",
+        "x": "When the network drops, a well-built AI agent picks up where it left off.\n\nA poorly built one starts again from step one.\n\n{link}",
+        "tiktok": "Network drops halfway through. Does your agent start again? #aiagents #buildwithai #learnai"
+      }
+    },
+    {
+      "slug": "2026-11-12-onereal",
+      "date": "2026-11-12",
+      "row_status": "planned",
+      "title": "Build for one real person",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "focus",
+        "bg": "navy",
+        "headline": "Build for one [real person]",
+        "sub": "Start with someone you know.",
+        "main": {
+          "sticker": "Start here",
+          "icon": "users-three",
+          "title": "Your aunty's shop and how she tracks orders.",
+          "note": "One real person you can watch and ask."
+        },
+        "aside": {
+          "icon": "rocket-launch",
+          "title": "A million users",
+          "note": "Can wait."
+        },
+        "tune": {
+          "f916": {
+            "shapes": [
+              [
+                "dot",
+                880,
+                -200,
+                340,
+                "yellow"
+              ],
+              [
+                "cross",
+                860,
+                1250,
+                120,
+                "pink",
+                12
+              ],
+              [
+                "dot",
+                -180,
+                1600,
+                520,
+                "blue"
+              ]
+            ]
+          }
+        }
+      },
+      "lint_allow": {},
+      "captions": {
+        "instagram": "Your first AI app doesn't need a million users.\n\nBuild it for one real person you know, like your aunty's shop. Watch how she tracks orders today. Build a simple helper. Hand her the phone and see what she does.\n\nOne real user teaches you more than a big plan.\n\nStart with someone you know: link in bio.\n\n#BuildWithAI #FirstApp #LearnAI #Univelcity",
+        "facebook": "Your first AI app doesn't need a million users.\n\nBuild it for one real person you know, like your aunty's shop. Watch how she tracks orders today. Build a simple helper. Hand her the phone and see what she does.\n\nOne real user teaches you more than a big plan.\n\nStart with someone you know: {link}",
+        "x": "Your first AI app doesn't need a million users.\n\nBuild it for one real person you know, like your aunty's shop.\n\n{link}",
+        "tiktok": "Who is the one person you'd build your first AI app for? #buildwithai #firstapp #learnai"
+      }
+    }
+  ]
+}
