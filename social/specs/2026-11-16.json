@@ -1,0 +1,223 @@
+{
+  "week_start": "2026-11-16",
+  "theme": "Build something people [need]",
+  "campaign": "2026-11-16-build-something-people-need",
+  "week_status": "review",
+  "allow_urgency": false,
+  "notes": [
+    "No copy or artwork names Global Entrepreneurship Week or any other event, per your 11 Oct steer. The week only leans on its idea of building something people need.",
+    "Monday's visual notes ask for a Lagos or Abuja setting. The stills and captions name no city, so they stay inside the no-geography rule; the setting can still come through in the reel footage if you want it there.",
+    "A = V / T is left off the still images; the calendar asks for it at the end of Monday's reel.",
+    "Wednesday mentions Pidgin as the kind of message to test on. It's a language name, which BRAND.md allows, and it comes straight from the row.",
+    "Thursday says 'a smaller model' in general terms only. No model, lab or tool is named, and there are no currency amounts.",
+    "All four rows are brand rows still marked planned, so every post is labelled Draft. The calendar also shows the weeks of 12 Oct to 9 Nov still waiting on your review.",
+    "Flow posts with a speech bubble render its text white-on-white on a navy background (a kit bug). This week avoids it by putting Monday on green; the kit needs a one-line fix (set the bubble text colour) before a navy flow post is used."
+  ],
+  "posts": [
+    {
+      "slug": "2026-11-16-ownit",
+      "date": "2026-11-16",
+      "row_status": "planned",
+      "title": "Build something you own",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "flow",
+        "bg": "green",
+        "headline": "Build something you [own]",
+        "sub": "Your AI skills can start it.",
+        "steps": [
+          {
+            "kind": "note",
+            "text": "A tailor's booking helper",
+            "label": "Idea"
+          },
+          {
+            "kind": "screen",
+            "label": "First version"
+          },
+          {
+            "kind": "bubble",
+            "text": "Book me for Friday.",
+            "label": "First user"
+          }
+        ],
+        "tune": {
+          "f45": {
+            "hl": 118,
+            "hlw": 860,
+            "shapes": [
+              [
+                "dot",
+                930,
+                -230,
+                300,
+                "blue"
+              ],
+              [
+                "dot",
+                -80,
+                880,
+                170,
+                "pink"
+              ]
+            ]
+          },
+          "f916": {
+            "hl": 118,
+            "hlw": 860,
+            "shapes": [
+              [
+                "dot",
+                960,
+                -240,
+                340,
+                "blue"
+              ],
+              [
+                "cross",
+                860,
+                1120,
+                130,
+                "yellow"
+              ],
+              [
+                "dot",
+                820,
+                1660,
+                500,
+                "pink"
+              ]
+            ]
+          }
+        }
+      },
+      "captions": {
+        "instagram": "Your AI skills aren't only for landing a job. They can be the start of something you own.\n\nA booking helper for a tailor. A quiz app for a tutor. Start with one idea, build a rough first version, and put it in front of your first real user.\n\nWe'll coach you to build it. Browse our AI courses: link in bio.\n\n#BuildWithAI #AIProducts #LearnAI #Univelcity",
+        "facebook": "Your AI skills aren't only for landing a job. They can be the start of something you own.\n\nA booking helper for a tailor. A quiz app for a tutor. Start with one idea, build a rough first version, and put it in front of your first real user.\n\nWe'll coach you to build it. Browse our AI courses: {link}",
+        "x": "Your AI skills aren't only for a job. They can be the start of something you own.\n\nWe'll coach you to build it.\n\n{link}",
+        "tiktok": "Your AI skills: a job, or the start of something you own? #buildwithai #aiproducts #learnai"
+      }
+    },
+    {
+      "slug": "2026-11-17-askfive",
+      "date": "2026-11-17",
+      "row_status": "planned",
+      "title": "Ask five people first",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "checklist",
+        "bg": "white",
+        "headline": "Ask [five people] first",
+        "title": "Before any code",
+        "items": [
+          "A shop owner",
+          "A student",
+          "A rider",
+          "A nurse",
+          "A parent"
+        ],
+        "stickers": [
+          "Talk before you code"
+        ],
+        "tune": {
+          "f45": {
+            "shapes": [
+              [
+                "dot",
+                880,
+                -200,
+                340,
+                "blue"
+              ],
+              [
+                "dot",
+                -90,
+                700,
+                170,
+                "pink"
+              ]
+            ]
+          }
+        }
+      },
+      "captions": {
+        "instagram": "Before you build anything, ask five real people about the problem.\n\nA shop owner. A student. A rider. A nurse. A parent. If none of them care, you just saved yourself months. If they do, what they tell you will reshape the idea before you write any code.\n\nTalk before you code. Browse our AI courses: link in bio.\n\n#ProductThinking #AIProducts #BuildWithAI #LearnAI #Univelcity",
+        "facebook": "Before you build anything, ask five real people about the problem.\n\nA shop owner. A student. A rider. A nurse. A parent. If none of them care, you just saved yourself months. If they do, what they tell you will reshape the idea before you write any code.\n\nTalk before you code. Browse our AI courses: {link}",
+        "x": "Before you build anything, ask five real people about the problem.\n\nIf none of them care, you just saved months.\n\n{link}",
+        "tiktok": "Who are the five people you'd ask before you build? #productthinking #buildwithai #learnai"
+      }
+    },
+    {
+      "slug": "2026-11-18-realqs",
+      "date": "2026-11-18",
+      "row_status": "planned",
+      "title": "Test the real questions",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "blocks",
+        "style": "numbered",
+        "bg": "navy",
+        "headline": "Test the real [questions]",
+        "sub": "Trust starts with tests.",
+        "items": [
+          {
+            "icon": "chat-circle-text",
+            "title": "Collect real questions",
+            "note": "Messy spelling and Pidgin too"
+          },
+          {
+            "icon": "check-circle",
+            "title": "Score every answer",
+            "note": "Right or wrong"
+          },
+          {
+            "icon": "wrench",
+            "title": "Fix the weak spot",
+            "note": "Then test again"
+          }
+        ],
+        "badge": {
+          "icon": "shield-check",
+          "text": "Ready"
+        }
+      },
+      "captions": {
+        "instagram": "Before customers trust your AI product, test it on the real questions they'll actually ask.\n\nMessy spelling. Pidgin. The way people really type. Collect those questions, score every answer right or wrong, and fix the weak spots before you call it ready.\n\nTrust starts with tests. We'll show you how: link in bio.\n\n#AIEvals #AIProducts #BuildWithAI #LearnAI #Univelcity",
+        "facebook": "Before customers trust your AI product, test it on the real questions they'll actually ask.\n\nMessy spelling. Pidgin. The way people really type. Collect those questions, score every answer right or wrong, and fix the weak spots before you call it ready.\n\nTrust starts with tests. We'll show you how: {link}",
+        "x": "Before customers trust your AI product, test it on the real questions they'll actually ask. Messy spelling and Pidgin included.\n\nWe'll show you how.\n\n{link}",
+        "tiktok": "Would your AI understand the way your customers really type? #aievals #buildwithai #learnai"
+      }
+    },
+    {
+      "slug": "2026-11-19-costgrow",
+      "date": "2026-11-19",
+      "row_status": "planned",
+      "title": "Know the cost to grow",
+      "url": "https://univelcity.com/courses",
+      "art": {
+        "archetype": "compare",
+        "bg": "green",
+        "headline": "Know the cost to [grow]",
+        "sub": "Cost per answer first.",
+        "left": {
+          "icon": "trend-up",
+          "title": "Every user costs more",
+          "line": "Not a business yet.",
+          "detail": "Each answer at full price."
+        },
+        "right": {
+          "icon": "check-circle",
+          "title": "Cost settles",
+          "line": "Users keep growing.",
+          "detail": "Smaller model for easy questions. Common answers saved."
+        }
+      },
+      "captions": {
+        "instagram": "If your AI product costs more with every new user than it earns, it isn't a business yet.\n\nKnow the cost of each answer before you grow. Send easy questions to a smaller model. Save the answers people ask for again and again. Then users can keep growing while the cost settles.\n\nCost per answer first. Browse our AI courses: link in bio.\n\n#AIArchitecture #BuildWithAI #LearnAI #Univelcity",
+        "facebook": "If your AI product costs more with every new user than it earns, it isn't a business yet.\n\nKnow the cost of each answer before you grow. Send easy questions to a smaller model. Save the answers people ask for again and again. Then users can keep growing while the cost settles.\n\nCost per answer first. Browse our AI courses: {link}",
+        "x": "If your AI product costs more with every new user than it earns, it isn't a business yet.\n\nKnow the cost of each answer before you grow.\n\n{link}",
+        "tiktok": "Do you know what each answer from your AI app costs you? #aiarchitecture #buildwithai #learnai"
+      }
+    }
+  ]
+}
